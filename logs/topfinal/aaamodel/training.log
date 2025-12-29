@@ -1,1633 +1,246 @@
-2025-10-10 10:40:51,991 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 10:40:52,071 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 10:40:52,150 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 10:55:26,473 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 10:55:26,552 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 10:55:26,730 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 10:55:29,770 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 10:55:29,843 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 10:55:29,922 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 10:58:06,634 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 10:58:06,713 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 10:58:06,786 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 10:58:09,820 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 10:58:09,893 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 10:58:09,967 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 11:02:19,661 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 11:02:19,736 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 11:02:19,809 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 11:03:13,978 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 11:03:14,051 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 11:03:14,125 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 11:11:31,788 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 11:11:31,861 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 11:11:31,938 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 11:13:42,925 - 
+2025-12-29 17:51:26,755 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Sheep_Weight\train_large_cleaned_o1.txt
+2025-12-29 17:51:26,829 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Sheep_Weight\val_large_cleaned_o1.txt
+2025-12-29 17:51:26,905 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Sheep_Weight\test_large_cleaned_o1.txt
+2025-12-29 17:51:27,000 - Model Parameters: Total=11,177,025, Trainable=11,177,025
+2025-12-29 17:51:27,000 - Model Parameters (MB): Total=42.64, Trainable=42.64
+2025-12-29 17:51:44,222 - Parameter distribution plot saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\parameter_distribution.png
+2025-12-29 17:54:50,785 - 
 Epoch 1/60
-2025-10-10 11:13:42,926 - Train - Loss: 1871.7220, MAE: 35.0024, MAPE: 46.96%, R2: -2.9054
-2025-10-10 11:13:42,926 - Val - Loss: 857.5963, MAE: 26.0959, MAPE: 36.81%, R2: -1.0203
-2025-10-10 11:15:53,573 - 
+2025-12-29 17:54:50,785 - Train - Loss: 1878.2520, MAE: 35.2485, MAPE: 48.01%, R2: -2.9160
+2025-12-29 17:54:50,785 - Val - Loss: 2442.0922, MAE: 41.2922, MAPE: 53.18%, R2: -4.7530
+2025-12-29 17:54:50,785 - Epoch Training Time: 131.11 seconds
+2025-12-29 17:54:50,853 - Saved new best model with val_loss 2442.0922 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 17:54:50,975 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 17:54:51,435 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 17:54:51,537 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 17:57:39,371 - 
 Epoch 2/60
-2025-10-10 11:15:53,573 - Train - Loss: 76.4777, MAE: 6.8022, MAPE: 9.81%, R2: 0.8404
-2025-10-10 11:15:53,574 - Val - Loss: 65.9558, MAE: 6.2915, MAPE: 9.14%, R2: 0.8446
-2025-10-10 11:18:28,009 - 
+2025-12-29 17:57:39,371 - Train - Loss: 72.3218, MAE: 6.6795, MAPE: 9.61%, R2: 0.8491
+2025-12-29 17:57:39,371 - Val - Loss: 158.5157, MAE: 10.2911, MAPE: 13.42%, R2: 0.6266
+2025-12-29 17:57:39,371 - Epoch Training Time: 110.91 seconds
+2025-12-29 17:57:39,422 - Saved new best model with val_loss 158.5157 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 17:57:39,509 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 17:57:39,831 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 17:57:39,919 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:00:20,297 - 
 Epoch 3/60
-2025-10-10 11:18:28,009 - Train - Loss: 61.5826, MAE: 6.1462, MAPE: 8.88%, R2: 0.8715
-2025-10-10 11:18:28,009 - Val - Loss: 46.9903, MAE: 5.3369, MAPE: 7.80%, R2: 0.8893
-2025-10-10 11:20:40,200 - 
+2025-12-29 18:00:20,297 - Train - Loss: 54.8815, MAE: 5.7515, MAPE: 8.22%, R2: 0.8855
+2025-12-29 18:00:20,297 - Val - Loss: 102.0841, MAE: 8.1692, MAPE: 12.72%, R2: 0.7595
+2025-12-29 18:00:20,297 - Epoch Training Time: 105.81 seconds
+2025-12-29 18:00:20,348 - Saved new best model with val_loss 102.0841 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:00:20,440 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:00:20,895 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:00:20,977 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:03:00,955 - 
 Epoch 4/60
-2025-10-10 11:20:40,200 - Train - Loss: 55.4244, MAE: 5.7906, MAPE: 8.30%, R2: 0.8844
-2025-10-10 11:20:40,200 - Val - Loss: 44.6060, MAE: 5.0969, MAPE: 7.69%, R2: 0.8949
-2025-10-10 11:22:47,016 - 
+2025-12-29 18:03:00,955 - Train - Loss: 56.3206, MAE: 5.8808, MAPE: 8.53%, R2: 0.8825
+2025-12-29 18:03:00,955 - Val - Loss: 41.9969, MAE: 5.1396, MAPE: 7.64%, R2: 0.9011
+2025-12-29 18:03:00,956 - Epoch Training Time: 104.86 seconds
+2025-12-29 18:03:01,016 - Saved new best model with val_loss 41.9969 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:03:01,117 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:03:01,510 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:03:01,604 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:05:41,984 - 
 Epoch 5/60
-2025-10-10 11:22:47,016 - Train - Loss: 49.1004, MAE: 5.4878, MAPE: 7.84%, R2: 0.8976
-2025-10-10 11:22:47,016 - Val - Loss: 69.8011, MAE: 6.5396, MAPE: 9.36%, R2: 0.8356
-2025-10-10 11:24:54,033 - 
+2025-12-29 18:05:41,984 - Train - Loss: 49.9180, MAE: 5.5176, MAPE: 7.84%, R2: 0.8959
+2025-12-29 18:05:41,984 - Val - Loss: 119.5897, MAE: 8.9175, MAPE: 12.63%, R2: 0.7183
+2025-12-29 18:05:41,984 - Epoch Training Time: 106.79 seconds
+2025-12-29 18:05:42,081 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:05:42,442 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:05:42,527 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:08:27,384 - 
 Epoch 6/60
-2025-10-10 11:24:54,033 - Train - Loss: 45.1385, MAE: 5.2677, MAPE: 7.57%, R2: 0.9059
-2025-10-10 11:24:54,034 - Val - Loss: 41.8555, MAE: 5.0376, MAPE: 7.70%, R2: 0.9014
-2025-10-10 11:27:00,878 - 
+2025-12-29 18:08:27,384 - Train - Loss: 48.0152, MAE: 5.4366, MAPE: 7.75%, R2: 0.8999
+2025-12-29 18:08:27,384 - Val - Loss: 98.0519, MAE: 8.1466, MAPE: 10.69%, R2: 0.7690
+2025-12-29 18:08:27,384 - Epoch Training Time: 111.78 seconds
+2025-12-29 18:08:27,464 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:08:27,777 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:08:27,849 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:11:12,739 - 
 Epoch 7/60
-2025-10-10 11:27:00,878 - Train - Loss: 45.4338, MAE: 5.2973, MAPE: 7.61%, R2: 0.9052
-2025-10-10 11:27:00,878 - Val - Loss: 69.4807, MAE: 6.9116, MAPE: 10.56%, R2: 0.8363
-2025-10-10 11:29:08,119 - 
+2025-12-29 18:11:12,739 - Train - Loss: 43.5257, MAE: 5.1302, MAPE: 7.28%, R2: 0.9092
+2025-12-29 18:11:12,739 - Val - Loss: 41.3651, MAE: 5.0823, MAPE: 7.29%, R2: 0.9026
+2025-12-29 18:11:12,739 - Epoch Training Time: 111.11 seconds
+2025-12-29 18:11:12,791 - Saved new best model with val_loss 41.3651 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:11:12,878 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:11:13,207 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:11:13,383 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:13:57,908 - 
 Epoch 8/60
-2025-10-10 11:29:08,119 - Train - Loss: 41.5079, MAE: 5.0122, MAPE: 7.18%, R2: 0.9134
-2025-10-10 11:29:08,119 - Val - Loss: 37.3085, MAE: 4.7798, MAPE: 6.92%, R2: 0.9121
-2025-10-10 11:31:14,845 - 
+2025-12-29 18:13:57,908 - Train - Loss: 41.0980, MAE: 5.0213, MAPE: 7.24%, R2: 0.9143
+2025-12-29 18:13:57,908 - Val - Loss: 103.9617, MAE: 8.8285, MAPE: 13.11%, R2: 0.7551
+2025-12-29 18:13:57,908 - Epoch Training Time: 111.12 seconds
+2025-12-29 18:13:57,989 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:13:58,323 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:13:58,403 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:16:47,686 - 
 Epoch 9/60
-2025-10-10 11:31:14,845 - Train - Loss: 39.1467, MAE: 4.9004, MAPE: 7.04%, R2: 0.9183
-2025-10-10 11:31:14,845 - Val - Loss: 75.5632, MAE: 7.2931, MAPE: 10.85%, R2: 0.8220
-2025-10-10 11:33:21,691 - 
+2025-12-29 18:16:47,688 - Train - Loss: 40.5193, MAE: 4.9658, MAPE: 7.11%, R2: 0.9155
+2025-12-29 18:16:47,688 - Val - Loss: 56.4109, MAE: 5.9077, MAPE: 8.59%, R2: 0.8671
+2025-12-29 18:16:47,688 - Epoch Training Time: 115.96 seconds
+2025-12-29 18:16:47,777 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:16:48,092 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:16:48,172 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:19:36,229 - 
 Epoch 10/60
-2025-10-10 11:33:21,691 - Train - Loss: 35.5559, MAE: 4.6648, MAPE: 6.66%, R2: 0.9259
-2025-10-10 11:33:21,691 - Val - Loss: 32.9879, MAE: 4.4501, MAPE: 6.51%, R2: 0.9223
-2025-10-10 11:35:28,602 - 
+2025-12-29 18:19:36,229 - Train - Loss: 38.3277, MAE: 4.8509, MAPE: 6.91%, R2: 0.9200
+2025-12-29 18:19:36,229 - Val - Loss: 39.3967, MAE: 4.8859, MAPE: 7.24%, R2: 0.9072
+2025-12-29 18:19:36,229 - Epoch Training Time: 114.33 seconds
+2025-12-29 18:19:36,294 - Saved new best model with val_loss 39.3967 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:19:36,405 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:19:36,798 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:19:36,895 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:22:23,337 - 
 Epoch 11/60
-2025-10-10 11:35:28,602 - Train - Loss: 30.2544, MAE: 4.3206, MAPE: 6.21%, R2: 0.9369
-2025-10-10 11:35:28,602 - Val - Loss: 27.3527, MAE: 4.1150, MAPE: 6.04%, R2: 0.9356
-2025-10-10 11:37:34,048 - 
+2025-12-29 18:22:23,337 - Train - Loss: 29.5629, MAE: 4.2375, MAPE: 6.06%, R2: 0.9384
+2025-12-29 18:22:23,337 - Val - Loss: 28.9419, MAE: 4.2175, MAPE: 6.20%, R2: 0.9318
+2025-12-29 18:22:23,337 - Epoch Training Time: 111.27 seconds
+2025-12-29 18:22:23,396 - Saved new best model with val_loss 28.9419 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:22:23,489 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:22:23,873 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:22:23,961 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:25:10,285 - 
 Epoch 12/60
-2025-10-10 11:37:34,048 - Train - Loss: 27.4745, MAE: 4.0939, MAPE: 5.86%, R2: 0.9427
-2025-10-10 11:37:34,048 - Val - Loss: 30.7406, MAE: 4.2645, MAPE: 6.06%, R2: 0.9276
-2025-10-10 11:39:39,594 - 
+2025-12-29 18:25:10,285 - Train - Loss: 30.7122, MAE: 4.3253, MAPE: 6.19%, R2: 0.9359
+2025-12-29 18:25:10,285 - Val - Loss: 28.0253, MAE: 4.1141, MAPE: 6.07%, R2: 0.9340
+2025-12-29 18:25:10,285 - Epoch Training Time: 107.26 seconds
+2025-12-29 18:25:10,348 - Saved new best model with val_loss 28.0253 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:25:10,425 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:25:10,864 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:25:10,933 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:27:54,402 - 
 Epoch 13/60
-2025-10-10 11:39:39,596 - Train - Loss: 26.0117, MAE: 3.9817, MAPE: 5.70%, R2: 0.9457
-2025-10-10 11:39:39,596 - Val - Loss: 27.4217, MAE: 4.1393, MAPE: 6.12%, R2: 0.9354
-2025-10-10 11:41:44,935 - 
+2025-12-29 18:27:54,402 - Train - Loss: 25.8586, MAE: 3.9711, MAPE: 5.70%, R2: 0.9461
+2025-12-29 18:27:54,402 - Val - Loss: 27.9897, MAE: 4.1341, MAPE: 6.10%, R2: 0.9341
+2025-12-29 18:27:54,402 - Epoch Training Time: 106.05 seconds
+2025-12-29 18:27:54,456 - Saved new best model with val_loss 27.9897 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:27:54,543 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:27:54,854 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:27:54,932 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:30:38,872 - 
 Epoch 14/60
-2025-10-10 11:41:44,935 - Train - Loss: 26.9781, MAE: 4.0672, MAPE: 5.80%, R2: 0.9437
-2025-10-10 11:41:44,935 - Val - Loss: 27.2200, MAE: 4.1282, MAPE: 6.06%, R2: 0.9359
-2025-10-10 11:43:50,398 - 
+2025-12-29 18:30:38,872 - Train - Loss: 27.0662, MAE: 4.0650, MAPE: 5.81%, R2: 0.9436
+2025-12-29 18:30:38,872 - Val - Loss: 27.5967, MAE: 4.1413, MAPE: 6.06%, R2: 0.9350
+2025-12-29 18:30:38,872 - Epoch Training Time: 108.64 seconds
+2025-12-29 18:30:38,927 - Saved new best model with val_loss 27.5967 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:30:39,014 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:30:39,332 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:30:39,400 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:33:22,807 - 
 Epoch 15/60
-2025-10-10 11:43:50,398 - Train - Loss: 25.4080, MAE: 3.9288, MAPE: 5.59%, R2: 0.9470
-2025-10-10 11:43:50,398 - Val - Loss: 30.0697, MAE: 4.2457, MAPE: 6.06%, R2: 0.9292
-2025-10-10 11:45:55,465 - 
+2025-12-29 18:33:22,807 - Train - Loss: 25.1351, MAE: 3.9430, MAPE: 5.63%, R2: 0.9476
+2025-12-29 18:33:22,807 - Val - Loss: 27.2312, MAE: 4.0638, MAPE: 5.93%, R2: 0.9358
+2025-12-29 18:33:22,807 - Epoch Training Time: 109.06 seconds
+2025-12-29 18:33:22,859 - Saved new best model with val_loss 27.2312 to D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 18:33:22,940 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:33:23,262 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:33:23,336 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:36:07,657 - 
 Epoch 16/60
-2025-10-10 11:45:55,465 - Train - Loss: 22.5573, MAE: 3.7085, MAPE: 5.30%, R2: 0.9530
-2025-10-10 11:45:55,465 - Val - Loss: 27.5553, MAE: 4.0749, MAPE: 5.90%, R2: 0.9351
-2025-10-10 11:48:01,146 - 
+2025-12-29 18:36:07,657 - Train - Loss: 27.1104, MAE: 4.0740, MAPE: 5.79%, R2: 0.9435
+2025-12-29 18:36:07,657 - Val - Loss: 28.6703, MAE: 4.1187, MAPE: 6.00%, R2: 0.9325
+2025-12-29 18:36:07,657 - Epoch Training Time: 110.16 seconds
+2025-12-29 18:36:07,749 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:36:08,145 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:36:08,223 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:38:53,844 - 
 Epoch 17/60
-2025-10-10 11:48:01,147 - Train - Loss: 24.0584, MAE: 3.8459, MAPE: 5.50%, R2: 0.9498
-2025-10-10 11:48:01,147 - Val - Loss: 27.1731, MAE: 4.0638, MAPE: 5.88%, R2: 0.9360
-2025-10-10 11:50:06,822 - 
+2025-12-29 18:38:53,844 - Train - Loss: 23.8159, MAE: 3.8172, MAPE: 5.49%, R2: 0.9503
+2025-12-29 18:38:53,844 - Val - Loss: 27.6676, MAE: 4.0691, MAPE: 6.01%, R2: 0.9348
+2025-12-29 18:38:53,844 - Epoch Training Time: 112.45 seconds
+2025-12-29 18:38:53,933 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:38:54,265 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:38:54,343 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:41:42,457 - 
 Epoch 18/60
-2025-10-10 11:50:06,822 - Train - Loss: 22.4771, MAE: 3.6958, MAPE: 5.29%, R2: 0.9531
-2025-10-10 11:50:06,822 - Val - Loss: 30.4306, MAE: 4.2346, MAPE: 6.06%, R2: 0.9283
-2025-10-10 11:52:11,888 - 
+2025-12-29 18:41:42,458 - Train - Loss: 22.9918, MAE: 3.7557, MAPE: 5.36%, R2: 0.9521
+2025-12-29 18:41:42,458 - Val - Loss: 28.6222, MAE: 4.1509, MAPE: 6.04%, R2: 0.9326
+2025-12-29 18:41:42,458 - Epoch Training Time: 114.18 seconds
+2025-12-29 18:41:42,540 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:41:42,868 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:41:42,945 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:44:31,547 - 
 Epoch 19/60
-2025-10-10 11:52:11,889 - Train - Loss: 21.3113, MAE: 3.6257, MAPE: 5.15%, R2: 0.9555
-2025-10-10 11:52:11,889 - Val - Loss: 29.9223, MAE: 4.2210, MAPE: 6.08%, R2: 0.9295
-2025-10-10 11:54:17,670 - 
+2025-12-29 18:44:31,547 - Train - Loss: 22.7675, MAE: 3.7609, MAPE: 5.42%, R2: 0.9525
+2025-12-29 18:44:31,549 - Val - Loss: 30.8168, MAE: 4.3777, MAPE: 6.45%, R2: 0.9274
+2025-12-29 18:44:31,549 - Epoch Training Time: 114.93 seconds
+2025-12-29 18:44:31,632 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:44:31,950 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:44:32,027 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:47:17,405 - 
 Epoch 20/60
-2025-10-10 11:54:17,670 - Train - Loss: 21.8195, MAE: 3.6644, MAPE: 5.19%, R2: 0.9545
-2025-10-10 11:54:17,670 - Val - Loss: 30.0894, MAE: 4.2189, MAPE: 6.04%, R2: 0.9291
-2025-10-10 11:56:23,541 - 
+2025-12-29 18:47:17,405 - Train - Loss: 22.7607, MAE: 3.7355, MAPE: 5.33%, R2: 0.9525
+2025-12-29 18:47:17,405 - Val - Loss: 28.4256, MAE: 4.1405, MAPE: 6.00%, R2: 0.9330
+2025-12-29 18:47:17,405 - Epoch Training Time: 111.97 seconds
+2025-12-29 18:47:17,499 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:47:17,831 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:47:18,041 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:50:02,724 - 
 Epoch 21/60
-2025-10-10 11:56:23,541 - Train - Loss: 18.3332, MAE: 3.3531, MAPE: 4.79%, R2: 0.9618
-2025-10-10 11:56:23,541 - Val - Loss: 27.9661, MAE: 4.1188, MAPE: 5.95%, R2: 0.9341
-2025-10-10 11:58:29,313 - 
+2025-12-29 18:50:02,724 - Train - Loss: 21.7339, MAE: 3.6301, MAPE: 5.24%, R2: 0.9547
+2025-12-29 18:50:02,724 - Val - Loss: 28.2619, MAE: 4.1590, MAPE: 6.08%, R2: 0.9334
+2025-12-29 18:50:02,724 - Epoch Training Time: 108.02 seconds
+2025-12-29 18:50:02,819 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:50:03,163 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:50:03,259 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:52:42,630 - 
 Epoch 22/60
-2025-10-10 11:58:29,313 - Train - Loss: 17.5043, MAE: 3.3103, MAPE: 4.76%, R2: 0.9635
-2025-10-10 11:58:29,313 - Val - Loss: 28.0288, MAE: 4.1137, MAPE: 5.96%, R2: 0.9340
-2025-10-10 12:00:34,786 - 
+2025-12-29 18:52:42,630 - Train - Loss: 19.4007, MAE: 3.4562, MAPE: 4.98%, R2: 0.9595
+2025-12-29 18:52:42,630 - Val - Loss: 28.3465, MAE: 4.1376, MAPE: 6.01%, R2: 0.9332
+2025-12-29 18:52:42,630 - Epoch Training Time: 104.54 seconds
+2025-12-29 18:52:42,728 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:52:43,101 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:52:43,195 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:55:22,623 - 
 Epoch 23/60
-2025-10-10 12:00:34,787 - Train - Loss: 18.1135, MAE: 3.3445, MAPE: 4.80%, R2: 0.9622
-2025-10-10 12:00:34,787 - Val - Loss: 28.0153, MAE: 4.1236, MAPE: 5.97%, R2: 0.9340
-2025-10-10 12:02:40,048 - 
+2025-12-29 18:55:22,623 - Train - Loss: 20.6948, MAE: 3.5733, MAPE: 5.12%, R2: 0.9568
+2025-12-29 18:55:22,623 - Val - Loss: 30.5944, MAE: 4.2754, MAPE: 6.12%, R2: 0.9279
+2025-12-29 18:55:22,623 - Epoch Training Time: 105.61 seconds
+2025-12-29 18:55:22,703 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:55:23,002 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:55:23,078 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 18:58:10,046 - 
 Epoch 24/60
-2025-10-10 12:02:40,049 - Train - Loss: 19.3744, MAE: 3.4521, MAPE: 4.96%, R2: 0.9596
-2025-10-10 12:02:40,049 - Val - Loss: 27.8278, MAE: 4.1150, MAPE: 5.96%, R2: 0.9344
-2025-10-10 12:04:45,538 - 
+2025-12-29 18:58:10,046 - Train - Loss: 21.4391, MAE: 3.6003, MAPE: 5.17%, R2: 0.9553
+2025-12-29 18:58:10,046 - Val - Loss: 28.3746, MAE: 4.1477, MAPE: 6.03%, R2: 0.9332
+2025-12-29 18:58:10,046 - Epoch Training Time: 111.06 seconds
+2025-12-29 18:58:10,126 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 18:58:10,439 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 18:58:10,510 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 19:00:52,681 - 
 Epoch 25/60
-2025-10-10 12:04:45,538 - Train - Loss: 16.4640, MAE: 3.1843, MAPE: 4.58%, R2: 0.9657
-2025-10-10 12:04:45,538 - Val - Loss: 28.1475, MAE: 4.1324, MAPE: 5.97%, R2: 0.9337
-2025-10-10 12:06:51,416 - 
+2025-12-29 19:00:52,681 - Train - Loss: 18.8612, MAE: 3.4454, MAPE: 4.96%, R2: 0.9607
+2025-12-29 19:00:52,681 - Val - Loss: 28.4392, MAE: 4.1558, MAPE: 6.07%, R2: 0.9330
+2025-12-29 19:00:52,681 - Epoch Training Time: 106.64 seconds
+2025-12-29 19:00:52,765 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 19:00:53,191 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 19:00:53,276 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 19:03:30,412 - 
 Epoch 26/60
-2025-10-10 12:06:51,417 - Train - Loss: 19.1875, MAE: 3.4228, MAPE: 4.88%, R2: 0.9600
-2025-10-10 12:06:51,417 - Val - Loss: 28.2018, MAE: 4.1433, MAPE: 5.99%, R2: 0.9336
-2025-10-10 12:08:57,090 - 
+2025-12-29 19:03:30,412 - Train - Loss: 19.4788, MAE: 3.4831, MAPE: 4.99%, R2: 0.9594
+2025-12-29 19:03:30,412 - Val - Loss: 29.4258, MAE: 4.2000, MAPE: 6.06%, R2: 0.9307
+2025-12-29 19:03:30,412 - Epoch Training Time: 103.39 seconds
+2025-12-29 19:03:30,503 - Loss curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\loss_curve.png
+2025-12-29 19:03:30,855 - Metrics curves saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\metrics_curves.png
+2025-12-29 19:03:30,953 - Training speed curve saved at D:\Code\Python_Project\Sheep_Weight\logs\topfinal\aaamodel\training_speed.png
+2025-12-29 19:06:13,711 - 
 Epoch 27/60
-2025-10-10 12:08:57,090 - Train - Loss: 18.9558, MAE: 3.4080, MAPE: 4.86%, R2: 0.9605
-2025-10-10 12:08:57,090 - Val - Loss: 28.0889, MAE: 4.1302, MAPE: 5.98%, R2: 0.9338
-2025-10-10 12:11:02,649 - 
-Epoch 28/60
-2025-10-10 12:11:02,649 - Train - Loss: 17.3495, MAE: 3.2801, MAPE: 4.69%, R2: 0.9638
-2025-10-10 12:11:02,649 - Val - Loss: 28.3433, MAE: 4.1409, MAPE: 5.99%, R2: 0.9332
-2025-10-10 12:13:07,947 - 
-Epoch 29/60
-2025-10-10 12:13:07,947 - Train - Loss: 16.3379, MAE: 3.1733, MAPE: 4.54%, R2: 0.9659
-2025-10-10 12:13:07,947 - Val - Loss: 29.0906, MAE: 4.1879, MAPE: 6.03%, R2: 0.9315
-2025-10-10 12:13:07,947 - 
+2025-12-29 19:06:13,711 - Train - Loss: 21.2065, MAE: 3.6162, MAPE: 5.18%, R2: 0.9558
+2025-12-29 19:06:13,711 - Val - Loss: 28.9232, MAE: 4.2190, MAPE: 6.18%, R2: 0.9319
+2025-12-29 19:06:13,711 - Epoch Training Time: 109.03 seconds
+2025-12-29 19:06:13,711 - Early stopping triggered after 12 epochs without improvement
+2025-12-29 19:06:13,711 - 
 Evaluating on test set...
-2025-10-10 12:13:46,781 - 
+2025-12-29 19:07:08,861 - 
 Test Set Results:
-2025-10-10 12:13:46,781 - Loss: 28.4601
-2025-10-10 12:13:46,781 - MAE: 4.2260
-2025-10-10 12:13:46,782 - MAPE: 5.99%
-2025-10-10 12:13:46,782 - R2 Score: 0.9420
-2025-10-10 15:16:55,152 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 15:16:55,208 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 15:16:55,263 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 15:19:07,757 - 
-Epoch 1/60
-2025-10-10 15:19:07,757 - Train - Loss: 1877.8640, MAE: 35.2977, MAPE: 48.08%, R2: -2.9163
-2025-10-10 15:19:07,757 - Val - Loss: 526.2233, MAE: 20.6309, MAPE: 32.99%, R2: -0.2397
-2025-10-10 15:25:26,919 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-10 15:25:26,974 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-10 15:25:27,030 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-10 15:27:36,691 - 
-Epoch 1/60
-2025-10-10 15:27:36,691 - Train - Loss: 1941.4000, MAE: 35.6951, MAPE: 48.16%, R2: -3.0473
-2025-10-10 15:27:36,691 - Val - Loss: 303.4268, MAE: 13.8809, MAPE: 20.71%, R2: 0.2852
-2025-10-10 15:27:36,786 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:27:36,999 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:29:46,743 - 
-Epoch 2/60
-2025-10-10 15:29:46,743 - Train - Loss: 76.2172, MAE: 6.7752, MAPE: 9.76%, R2: 0.8409
-2025-10-10 15:29:46,743 - Val - Loss: 66.8200, MAE: 6.3873, MAPE: 9.03%, R2: 0.8426
-2025-10-10 15:29:46,815 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:29:47,057 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:31:56,084 - 
-Epoch 3/60
-2025-10-10 15:31:56,084 - Train - Loss: 61.0131, MAE: 6.0909, MAPE: 8.74%, R2: 0.8727
-2025-10-10 15:31:56,084 - Val - Loss: 50.8369, MAE: 5.5087, MAPE: 7.92%, R2: 0.8802
-2025-10-10 15:31:56,165 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:31:56,419 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:34:06,964 - 
-Epoch 4/60
-2025-10-10 15:34:06,964 - Train - Loss: 56.3483, MAE: 5.8212, MAPE: 8.36%, R2: 0.8825
-2025-10-10 15:34:06,964 - Val - Loss: 129.2038, MAE: 9.6981, MAPE: 14.26%, R2: 0.6956
-2025-10-10 15:34:07,035 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:34:07,339 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:36:14,605 - 
-Epoch 5/60
-2025-10-10 15:36:14,605 - Train - Loss: 48.2991, MAE: 5.4176, MAPE: 7.75%, R2: 0.8993
-2025-10-10 15:36:14,605 - Val - Loss: 173.9464, MAE: 11.7509, MAPE: 17.11%, R2: 0.5902
-2025-10-10 15:36:14,682 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:36:14,931 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:38:22,024 - 
-Epoch 6/60
-2025-10-10 15:38:22,024 - Train - Loss: 47.9595, MAE: 5.4300, MAPE: 7.85%, R2: 0.9000
-2025-10-10 15:38:22,024 - Val - Loss: 56.6391, MAE: 5.8859, MAPE: 8.12%, R2: 0.8666
-2025-10-10 15:38:22,095 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:38:22,326 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:40:34,191 - 
-Epoch 7/60
-2025-10-10 15:40:34,191 - Train - Loss: 45.7023, MAE: 5.2785, MAPE: 7.56%, R2: 0.9047
-2025-10-10 15:40:34,191 - Val - Loss: 35.9691, MAE: 4.6297, MAPE: 6.92%, R2: 0.9153
-2025-10-10 15:40:34,266 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:40:34,502 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:42:45,842 - 
-Epoch 8/60
-2025-10-10 15:42:45,842 - Train - Loss: 39.5697, MAE: 4.9444, MAPE: 7.12%, R2: 0.9175
-2025-10-10 15:42:45,842 - Val - Loss: 34.7472, MAE: 4.6467, MAPE: 6.89%, R2: 0.9181
-2025-10-10 15:42:45,918 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:42:46,163 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:44:54,134 - 
-Epoch 9/60
-2025-10-10 15:44:54,134 - Train - Loss: 39.9289, MAE: 4.9484, MAPE: 7.08%, R2: 0.9167
-2025-10-10 15:44:54,134 - Val - Loss: 46.1266, MAE: 5.4351, MAPE: 8.50%, R2: 0.8913
-2025-10-10 15:44:54,209 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:44:54,521 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:47:02,035 - 
-Epoch 10/60
-2025-10-10 15:47:02,035 - Train - Loss: 38.6897, MAE: 4.8371, MAPE: 6.92%, R2: 0.9193
-2025-10-10 15:47:02,035 - Val - Loss: 55.9052, MAE: 5.8807, MAPE: 8.26%, R2: 0.8683
-2025-10-10 15:47:02,107 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:47:02,326 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:49:10,379 - 
-Epoch 11/60
-2025-10-10 15:49:10,379 - Train - Loss: 31.6793, MAE: 4.4020, MAPE: 6.30%, R2: 0.9339
-2025-10-10 15:49:10,379 - Val - Loss: 28.4257, MAE: 4.1704, MAPE: 6.11%, R2: 0.9330
-2025-10-10 15:49:10,450 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:49:10,674 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:51:19,106 - 
-Epoch 12/60
-2025-10-10 15:51:19,107 - Train - Loss: 29.5663, MAE: 4.2531, MAPE: 6.05%, R2: 0.9384
-2025-10-10 15:51:19,107 - Val - Loss: 28.3111, MAE: 4.1327, MAPE: 6.01%, R2: 0.9333
-2025-10-10 15:51:19,178 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:51:19,403 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:53:26,837 - 
-Epoch 13/60
-2025-10-10 15:53:26,837 - Train - Loss: 28.3465, MAE: 4.1723, MAPE: 5.93%, R2: 0.9409
-2025-10-10 15:53:26,837 - Val - Loss: 26.9411, MAE: 4.0539, MAPE: 5.95%, R2: 0.9365
-2025-10-10 15:53:26,911 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:53:27,136 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:55:35,143 - 
-Epoch 14/60
-2025-10-10 15:55:35,143 - Train - Loss: 27.6171, MAE: 4.1159, MAPE: 5.87%, R2: 0.9423
-2025-10-10 15:55:35,143 - Val - Loss: 26.9644, MAE: 4.0430, MAPE: 5.90%, R2: 0.9365
-2025-10-10 15:55:35,215 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:55:35,524 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:57:47,296 - 
-Epoch 15/60
-2025-10-10 15:57:47,296 - Train - Loss: 26.0474, MAE: 4.0106, MAPE: 5.74%, R2: 0.9457
-2025-10-10 15:57:47,296 - Val - Loss: 27.5523, MAE: 4.0611, MAPE: 5.91%, R2: 0.9351
-2025-10-10 15:57:47,372 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:57:47,610 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 15:59:58,007 - 
-Epoch 16/60
-2025-10-10 15:59:58,007 - Train - Loss: 25.4033, MAE: 3.9323, MAPE: 5.61%, R2: 0.9470
-2025-10-10 15:59:58,007 - Val - Loss: 31.6923, MAE: 4.4157, MAPE: 6.48%, R2: 0.9253
-2025-10-10 15:59:58,082 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 15:59:58,318 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:02:14,182 - 
-Epoch 17/60
-2025-10-10 16:02:14,182 - Train - Loss: 26.5904, MAE: 4.0573, MAPE: 5.78%, R2: 0.9446
-2025-10-10 16:02:14,182 - Val - Loss: 26.8592, MAE: 4.0216, MAPE: 5.86%, R2: 0.9367
-2025-10-10 16:02:14,260 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:02:14,509 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:04:27,431 - 
-Epoch 18/60
-2025-10-10 16:04:27,431 - Train - Loss: 24.0916, MAE: 3.8549, MAPE: 5.51%, R2: 0.9498
-2025-10-10 16:04:27,431 - Val - Loss: 27.7061, MAE: 4.1015, MAPE: 5.97%, R2: 0.9347
-2025-10-10 16:04:27,508 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:04:27,752 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:06:42,650 - 
-Epoch 19/60
-2025-10-10 16:06:42,650 - Train - Loss: 23.0113, MAE: 3.7726, MAPE: 5.43%, R2: 0.9520
-2025-10-10 16:06:42,650 - Val - Loss: 28.4246, MAE: 4.1182, MAPE: 5.89%, R2: 0.9330
-2025-10-10 16:06:42,726 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:06:43,055 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:08:54,531 - 
-Epoch 20/60
-2025-10-10 16:08:54,531 - Train - Loss: 21.5086, MAE: 3.6708, MAPE: 5.24%, R2: 0.9552
-2025-10-10 16:08:54,531 - Val - Loss: 28.5054, MAE: 4.1726, MAPE: 6.10%, R2: 0.9328
-2025-10-10 16:08:54,608 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:08:54,850 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:11:05,226 - 
-Epoch 21/60
-2025-10-10 16:11:05,226 - Train - Loss: 18.9811, MAE: 3.4512, MAPE: 5.00%, R2: 0.9604
-2025-10-10 16:11:05,226 - Val - Loss: 26.7991, MAE: 4.0232, MAPE: 5.88%, R2: 0.9369
-2025-10-10 16:11:05,304 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:11:05,551 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:13:16,702 - 
-Epoch 22/60
-2025-10-10 16:13:16,702 - Train - Loss: 22.3118, MAE: 3.7027, MAPE: 5.31%, R2: 0.9535
-2025-10-10 16:13:16,702 - Val - Loss: 26.4739, MAE: 3.9942, MAPE: 5.82%, R2: 0.9376
-2025-10-10 16:13:16,775 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:13:17,004 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:15:28,123 - 
-Epoch 23/60
-2025-10-10 16:15:28,123 - Train - Loss: 20.5811, MAE: 3.5743, MAPE: 5.13%, R2: 0.9571
-2025-10-10 16:15:28,123 - Val - Loss: 27.0360, MAE: 4.0429, MAPE: 5.93%, R2: 0.9363
-2025-10-10 16:15:28,195 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:15:28,418 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:17:38,128 - 
-Epoch 24/60
-2025-10-10 16:17:38,129 - Train - Loss: 21.2915, MAE: 3.5951, MAPE: 5.15%, R2: 0.9556
-2025-10-10 16:17:38,129 - Val - Loss: 26.4312, MAE: 3.9907, MAPE: 5.81%, R2: 0.9377
-2025-10-10 16:17:38,199 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:17:38,509 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:19:50,862 - 
-Epoch 25/60
-2025-10-10 16:19:50,863 - Train - Loss: 21.9041, MAE: 3.6939, MAPE: 5.30%, R2: 0.9543
-2025-10-10 16:19:50,863 - Val - Loss: 26.6757, MAE: 4.0035, MAPE: 5.85%, R2: 0.9372
-2025-10-10 16:19:50,936 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:19:51,169 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:22:03,114 - 
-Epoch 26/60
-2025-10-10 16:22:03,114 - Train - Loss: 21.9415, MAE: 3.6736, MAPE: 5.25%, R2: 0.9542
-2025-10-10 16:22:03,114 - Val - Loss: 26.7328, MAE: 4.0140, MAPE: 5.82%, R2: 0.9370
-2025-10-10 16:22:03,187 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:22:03,422 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:24:15,145 - 
-Epoch 27/60
-2025-10-10 16:24:15,145 - Train - Loss: 18.5990, MAE: 3.3827, MAPE: 4.87%, R2: 0.9612
-2025-10-10 16:24:15,145 - Val - Loss: 26.6702, MAE: 4.0043, MAPE: 5.83%, R2: 0.9372
-2025-10-10 16:24:15,217 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:24:15,447 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:26:31,536 - 
-Epoch 28/60
-2025-10-10 16:26:31,537 - Train - Loss: 20.5137, MAE: 3.5677, MAPE: 5.10%, R2: 0.9572
-2025-10-10 16:26:31,537 - Val - Loss: 26.7807, MAE: 4.0064, MAPE: 5.81%, R2: 0.9369
-2025-10-10 16:26:31,610 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:26:31,838 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:28:48,000 - 
-Epoch 29/60
-2025-10-10 16:28:48,000 - Train - Loss: 23.0657, MAE: 3.7765, MAPE: 5.37%, R2: 0.9519
-2025-10-10 16:28:48,000 - Val - Loss: 26.6175, MAE: 3.9996, MAPE: 5.80%, R2: 0.9373
-2025-10-10 16:28:48,076 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:28:48,406 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:31:01,729 - 
-Epoch 30/60
-2025-10-10 16:31:01,729 - Train - Loss: 19.9132, MAE: 3.5030, MAPE: 5.02%, R2: 0.9585
-2025-10-10 16:31:01,729 - Val - Loss: 26.6604, MAE: 3.9993, MAPE: 5.82%, R2: 0.9372
-2025-10-10 16:31:01,802 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:31:02,043 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:33:12,125 - 
-Epoch 31/60
-2025-10-10 16:33:12,125 - Train - Loss: 20.3594, MAE: 3.5306, MAPE: 5.06%, R2: 0.9575
-2025-10-10 16:33:12,125 - Val - Loss: 26.8400, MAE: 4.0097, MAPE: 5.80%, R2: 0.9368
-2025-10-10 16:33:12,200 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:33:12,436 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:35:22,698 - 
-Epoch 32/60
-2025-10-10 16:35:22,698 - Train - Loss: 20.3176, MAE: 3.5329, MAPE: 5.05%, R2: 0.9576
-2025-10-10 16:35:22,698 - Val - Loss: 28.1586, MAE: 4.1276, MAPE: 6.05%, R2: 0.9337
-2025-10-10 16:35:22,811 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:35:23,078 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:37:31,932 - 
-Epoch 33/60
-2025-10-10 16:37:31,932 - Train - Loss: 20.6758, MAE: 3.5587, MAPE: 5.10%, R2: 0.9569
-2025-10-10 16:37:31,932 - Val - Loss: 27.1606, MAE: 4.0241, MAPE: 5.80%, R2: 0.9360
-2025-10-10 16:37:32,006 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:37:32,240 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:39:42,202 - 
-Epoch 34/60
-2025-10-10 16:39:42,202 - Train - Loss: 21.4474, MAE: 3.6350, MAPE: 5.21%, R2: 0.9553
-2025-10-10 16:39:42,202 - Val - Loss: 27.7540, MAE: 4.0644, MAPE: 5.84%, R2: 0.9346
-2025-10-10 16:39:42,277 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:39:42,591 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:41:52,142 - 
-Epoch 35/60
-2025-10-10 16:41:52,143 - Train - Loss: 20.1238, MAE: 3.5348, MAPE: 5.06%, R2: 0.9580
-2025-10-10 16:41:52,143 - Val - Loss: 26.9449, MAE: 4.0152, MAPE: 5.81%, R2: 0.9365
-2025-10-10 16:41:52,218 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-10 16:41:52,461 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-10 16:44:02,576 - 
-Epoch 36/60
-2025-10-10 16:44:02,577 - Train - Loss: 19.3319, MAE: 3.4653, MAPE: 4.95%, R2: 0.9597
-2025-10-10 16:44:02,577 - Val - Loss: 26.8231, MAE: 4.0071, MAPE: 5.80%, R2: 0.9368
-2025-10-10 16:44:02,577 - 
-Evaluating on test set...
-2025-10-10 16:44:41,989 - 
-Test Set Results:
-2025-10-10 16:44:41,989 - Loss: 26.7860
-2025-10-10 16:44:41,989 - MAE: 4.0207
-2025-10-10 16:44:41,989 - MAPE: 5.76%
-2025-10-10 16:44:41,989 - R2 Score: 0.9453
-2025-10-20 12:23:42,310 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-20 12:23:42,388 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-20 12:23:42,471 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-10-20 12:26:08,630 - 
-Epoch 1/60
-2025-10-20 12:26:08,630 - Train - Loss: 1895.2430, MAE: 35.2076, MAPE: 47.21%, R2: -2.9522
-2025-10-20 12:26:08,630 - Val - Loss: 613.7634, MAE: 19.5398, MAPE: 26.83%, R2: -0.4459
-2025-10-20 12:26:08,745 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:26:08,987 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:28:28,527 - 
-Epoch 2/60
-2025-10-20 12:28:28,527 - Train - Loss: 78.6819, MAE: 6.9111, MAPE: 9.98%, R2: 0.8359
-2025-10-20 12:28:28,528 - Val - Loss: 64.0429, MAE: 6.1788, MAPE: 9.07%, R2: 0.8491
-2025-10-20 12:28:28,601 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:28:28,852 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:30:47,085 - 
-Epoch 3/60
-2025-10-20 12:30:47,085 - Train - Loss: 62.2914, MAE: 6.1386, MAPE: 8.84%, R2: 0.8701
-2025-10-20 12:30:47,085 - Val - Loss: 62.8670, MAE: 6.1245, MAPE: 8.96%, R2: 0.8519
-2025-10-20 12:30:47,164 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:30:47,439 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:33:09,142 - 
-Epoch 4/60
-2025-10-20 12:33:09,142 - Train - Loss: 56.2397, MAE: 5.8423, MAPE: 8.35%, R2: 0.8827
-2025-10-20 12:33:09,142 - Val - Loss: 55.1295, MAE: 5.8039, MAPE: 7.94%, R2: 0.8701
-2025-10-20 12:33:09,220 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:33:09,558 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:35:28,244 - 
-Epoch 5/60
-2025-10-20 12:35:28,244 - Train - Loss: 53.7074, MAE: 5.6831, MAPE: 8.09%, R2: 0.8880
-2025-10-20 12:35:28,244 - Val - Loss: 45.2802, MAE: 5.2661, MAPE: 8.05%, R2: 0.8933
-2025-10-20 12:35:28,330 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:35:28,611 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:37:48,143 - 
-Epoch 6/60
-2025-10-20 12:37:48,143 - Train - Loss: 51.4061, MAE: 5.5639, MAPE: 8.00%, R2: 0.8928
-2025-10-20 12:37:48,143 - Val - Loss: 63.4505, MAE: 6.3691, MAPE: 8.75%, R2: 0.8505
-2025-10-20 12:37:48,221 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:37:48,480 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:40:10,060 - 
-Epoch 7/60
-2025-10-20 12:40:10,060 - Train - Loss: 46.3020, MAE: 5.2970, MAPE: 7.60%, R2: 0.9034
-2025-10-20 12:40:10,060 - Val - Loss: 141.4763, MAE: 10.1768, MAPE: 13.37%, R2: 0.6667
-2025-10-20 12:40:10,133 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:40:10,381 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:42:27,802 - 
-Epoch 8/60
-2025-10-20 12:42:27,802 - Train - Loss: 42.1341, MAE: 5.0654, MAPE: 7.26%, R2: 0.9121
-2025-10-20 12:42:27,802 - Val - Loss: 67.6311, MAE: 6.8735, MAPE: 10.25%, R2: 0.8407
-2025-10-20 12:42:27,877 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:42:28,136 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:44:42,195 - 
-Epoch 9/60
-2025-10-20 12:44:42,195 - Train - Loss: 41.6735, MAE: 5.0558, MAPE: 7.23%, R2: 0.9131
-2025-10-20 12:44:42,195 - Val - Loss: 40.1260, MAE: 4.8704, MAPE: 7.10%, R2: 0.9055
-2025-10-20 12:44:42,275 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:44:42,615 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:47:00,919 - 
-Epoch 10/60
-2025-10-20 12:47:00,919 - Train - Loss: 42.9604, MAE: 5.1530, MAPE: 7.38%, R2: 0.9104
-2025-10-20 12:47:00,919 - Val - Loss: 37.4823, MAE: 4.7602, MAPE: 6.97%, R2: 0.9117
-2025-10-20 12:47:00,992 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:47:01,233 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:49:13,409 - 
-Epoch 11/60
-2025-10-20 12:49:13,409 - Train - Loss: 30.3886, MAE: 4.2579, MAPE: 6.08%, R2: 0.9366
-2025-10-20 12:49:13,409 - Val - Loss: 27.9346, MAE: 4.1030, MAPE: 6.01%, R2: 0.9342
-2025-10-20 12:49:13,479 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:49:13,714 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:51:26,855 - 
-Epoch 12/60
-2025-10-20 12:51:26,855 - Train - Loss: 28.1048, MAE: 4.1733, MAPE: 5.98%, R2: 0.9414
-2025-10-20 12:51:26,855 - Val - Loss: 27.1301, MAE: 4.0521, MAPE: 5.99%, R2: 0.9361
-2025-10-20 12:51:26,929 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:51:27,167 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:53:40,674 - 
-Epoch 13/60
-2025-10-20 12:53:40,674 - Train - Loss: 27.9304, MAE: 4.1333, MAPE: 5.92%, R2: 0.9417
-2025-10-20 12:53:40,675 - Val - Loss: 27.4316, MAE: 4.0700, MAPE: 5.95%, R2: 0.9354
-2025-10-20 12:53:40,748 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:53:40,984 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:55:56,816 - 
-Epoch 14/60
-2025-10-20 12:55:56,816 - Train - Loss: 27.4092, MAE: 4.1022, MAPE: 5.85%, R2: 0.9428
-2025-10-20 12:55:56,816 - Val - Loss: 27.3768, MAE: 4.0831, MAPE: 5.97%, R2: 0.9355
-2025-10-20 12:55:56,898 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:55:57,243 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-20 12:58:32,483 - 
-Epoch 15/60
-2025-10-20 12:58:32,483 - Train - Loss: 24.1982, MAE: 3.8575, MAPE: 5.54%, R2: 0.9495
-2025-10-20 12:58:32,483 - Val - Loss: 30.3667, MAE: 4.3605, MAPE: 6.33%, R2: 0.9285
-2025-10-20 12:58:32,562 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-10-20 12:58:32,822 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-10-29 15:01:04,262 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-10-29 15:01:04,337 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-10-29 15:01:04,417 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-10 18:47:52,130 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-12-10 18:47:53,810 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-12-10 18:47:55,330 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-10 18:50:35,665 - 
-Epoch 1/60
-2025-12-10 18:50:35,665 - Train - Loss: 1865.0113, MAE: 34.9032, MAPE: 46.96%, R2: -2.8901
-2025-12-10 18:50:35,665 - Val - Loss: 1127.6764, MAE: 30.8202, MAPE: 44.94%, R2: -1.6565
-2025-12-10 18:50:35,754 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-10 18:50:36,031 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-10 18:52:56,421 - 
-Epoch 2/60
-2025-12-10 18:52:56,422 - Train - Loss: 72.4456, MAE: 6.7083, MAPE: 9.70%, R2: 0.8489
-2025-12-10 18:52:56,422 - Val - Loss: 58.4533, MAE: 5.9880, MAPE: 8.54%, R2: 0.8623
-2025-12-10 18:52:56,503 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-10 18:52:56,788 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:01:01,055 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-12-12 11:01:01,135 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-12-12 11:01:01,214 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-12 11:01:01,320 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-12 11:01:01,320 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-12 11:01:32,161 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-12 11:04:48,135 - 
-Epoch 1/60
-2025-12-12 11:04:48,135 - Train - Loss: 1776.1238, MAE: 33.9173, MAPE: 46.04%, R2: -2.7054
-2025-12-12 11:04:48,135 - Val - Loss: 244.6677, MAE: 12.3026, MAPE: 17.31%, R2: 0.4236
-2025-12-12 11:04:48,135 - Epoch Training Time: 137.99 seconds
-2025-12-12 11:04:48,224 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:04:48,494 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:04:48,574 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:08:23,481 - 
-Epoch 2/60
-2025-12-12 11:08:23,483 - Train - Loss: 79.6877, MAE: 6.9205, MAPE: 9.87%, R2: 0.8338
-2025-12-12 11:08:23,483 - Val - Loss: 63.5643, MAE: 6.2587, MAPE: 9.42%, R2: 0.8503
-2025-12-12 11:08:23,483 - Epoch Training Time: 157.35 seconds
-2025-12-12 11:08:23,564 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:08:23,901 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:08:23,977 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:11:52,684 - 
-Epoch 3/60
-2025-12-12 11:11:52,684 - Train - Loss: 62.4667, MAE: 6.1152, MAPE: 8.81%, R2: 0.8698
-2025-12-12 11:11:52,684 - Val - Loss: 74.0920, MAE: 6.9742, MAPE: 10.03%, R2: 0.8255
-2025-12-12 11:11:52,684 - Epoch Training Time: 150.97 seconds
-2025-12-12 11:11:52,786 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:11:53,220 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:11:53,308 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:15:17,424 - 
-Epoch 4/60
-2025-12-12 11:15:17,424 - Train - Loss: 53.7566, MAE: 5.7311, MAPE: 8.28%, R2: 0.8879
-2025-12-12 11:15:17,424 - Val - Loss: 66.5531, MAE: 6.7267, MAPE: 10.70%, R2: 0.8432
-2025-12-12 11:15:17,424 - Epoch Training Time: 147.74 seconds
-2025-12-12 11:15:17,509 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:15:17,842 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:15:17,926 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:18:45,069 - 
-Epoch 5/60
-2025-12-12 11:18:45,069 - Train - Loss: 50.1438, MAE: 5.5163, MAPE: 7.91%, R2: 0.8954
-2025-12-12 11:18:45,069 - Val - Loss: 164.1233, MAE: 11.2478, MAPE: 15.48%, R2: 0.6134
-2025-12-12 11:18:45,069 - Epoch Training Time: 149.63 seconds
-2025-12-12 11:18:45,169 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:18:45,508 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:18:45,591 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:22:12,539 - 
-Epoch 6/60
-2025-12-12 11:22:12,539 - Train - Loss: 47.2231, MAE: 5.3267, MAPE: 7.60%, R2: 0.9015
-2025-12-12 11:22:12,539 - Val - Loss: 47.2029, MAE: 5.4779, MAPE: 7.97%, R2: 0.8888
-2025-12-12 11:22:12,539 - Epoch Training Time: 150.70 seconds
-2025-12-12 11:22:12,620 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:22:12,946 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:22:13,042 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:25:37,340 - 
-Epoch 7/60
-2025-12-12 11:25:37,340 - Train - Loss: 42.0380, MAE: 5.0639, MAPE: 7.27%, R2: 0.9123
-2025-12-12 11:25:37,340 - Val - Loss: 405.1890, MAE: 17.2055, MAPE: 22.58%, R2: 0.0455
-2025-12-12 11:25:37,340 - Epoch Training Time: 147.29 seconds
-2025-12-12 11:25:37,515 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:25:37,843 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:25:37,923 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:29:09,773 - 
-Epoch 8/60
-2025-12-12 11:29:09,773 - Train - Loss: 41.5620, MAE: 5.0599, MAPE: 7.28%, R2: 0.9133
-2025-12-12 11:29:09,773 - Val - Loss: 55.6839, MAE: 5.9349, MAPE: 8.19%, R2: 0.8688
-2025-12-12 11:29:09,773 - Epoch Training Time: 154.55 seconds
-2025-12-12 11:29:09,863 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:29:10,198 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:29:10,289 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:32:38,581 - 
-Epoch 9/60
-2025-12-12 11:32:38,583 - Train - Loss: 39.3794, MAE: 4.9183, MAPE: 7.01%, R2: 0.9179
-2025-12-12 11:32:38,583 - Val - Loss: 38.8356, MAE: 4.9221, MAPE: 7.13%, R2: 0.9085
-2025-12-12 11:32:38,583 - Epoch Training Time: 153.87 seconds
-2025-12-12 11:32:38,753 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:32:39,435 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:32:39,642 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:36:01,823 - 
-Epoch 10/60
-2025-12-12 11:36:01,823 - Train - Loss: 38.6631, MAE: 4.8318, MAPE: 6.90%, R2: 0.9194
-2025-12-12 11:36:01,823 - Val - Loss: 30.7130, MAE: 4.3074, MAPE: 6.39%, R2: 0.9276
-2025-12-12 11:36:01,823 - Epoch Training Time: 147.41 seconds
-2025-12-12 11:36:01,906 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:36:02,323 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:36:02,453 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:39:27,539 - 
-Epoch 11/60
-2025-12-12 11:39:27,539 - Train - Loss: 29.9391, MAE: 4.2773, MAPE: 6.09%, R2: 0.9376
-2025-12-12 11:39:27,539 - Val - Loss: 27.3725, MAE: 4.0837, MAPE: 5.97%, R2: 0.9355
-2025-12-12 11:39:27,539 - Epoch Training Time: 148.00 seconds
-2025-12-12 11:39:27,622 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:39:28,040 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:39:28,115 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:42:57,522 - 
-Epoch 12/60
-2025-12-12 11:42:57,522 - Train - Loss: 28.7996, MAE: 4.2011, MAPE: 6.01%, R2: 0.9399
-2025-12-12 11:42:57,522 - Val - Loss: 26.4990, MAE: 3.9826, MAPE: 5.84%, R2: 0.9376
-2025-12-12 11:42:57,523 - Epoch Training Time: 154.94 seconds
-2025-12-12 11:42:57,608 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:42:57,945 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:42:58,020 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:46:24,025 - 
-Epoch 13/60
-2025-12-12 11:46:24,025 - Train - Loss: 25.4617, MAE: 3.9062, MAPE: 5.59%, R2: 0.9469
-2025-12-12 11:46:24,025 - Val - Loss: 26.6359, MAE: 4.0340, MAPE: 5.89%, R2: 0.9373
-2025-12-12 11:46:24,025 - Epoch Training Time: 148.71 seconds
-2025-12-12 11:46:24,117 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:46:24,452 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:46:24,592 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:49:50,261 - 
-Epoch 14/60
-2025-12-12 11:49:50,263 - Train - Loss: 23.2764, MAE: 3.7888, MAPE: 5.46%, R2: 0.9515
-2025-12-12 11:49:50,263 - Val - Loss: 25.8671, MAE: 3.9848, MAPE: 5.85%, R2: 0.9391
-2025-12-12 11:49:50,263 - Epoch Training Time: 150.09 seconds
-2025-12-12 11:49:50,350 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:49:50,689 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:49:50,775 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:53:22,923 - 
-Epoch 15/60
-2025-12-12 11:53:22,923 - Train - Loss: 23.7609, MAE: 3.8037, MAPE: 5.44%, R2: 0.9505
-2025-12-12 11:53:22,923 - Val - Loss: 25.6615, MAE: 3.9705, MAPE: 5.81%, R2: 0.9395
-2025-12-12 11:53:22,923 - Epoch Training Time: 153.58 seconds
-2025-12-12 11:53:23,108 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:53:23,445 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:53:23,528 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 11:56:54,668 - 
-Epoch 16/60
-2025-12-12 11:56:54,669 - Train - Loss: 25.0575, MAE: 3.9432, MAPE: 5.64%, R2: 0.9477
-2025-12-12 11:56:54,669 - Val - Loss: 26.7215, MAE: 4.0469, MAPE: 5.86%, R2: 0.9371
-2025-12-12 11:56:54,669 - Epoch Training Time: 152.04 seconds
-2025-12-12 11:56:54,760 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 11:56:55,109 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 11:56:55,198 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:00:25,288 - 
-Epoch 17/60
-2025-12-12 12:00:25,288 - Train - Loss: 23.8694, MAE: 3.8118, MAPE: 5.45%, R2: 0.9502
-2025-12-12 12:00:25,288 - Val - Loss: 26.0490, MAE: 4.0056, MAPE: 5.86%, R2: 0.9386
-2025-12-12 12:00:25,288 - Epoch Training Time: 152.33 seconds
-2025-12-12 12:00:25,378 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:00:25,729 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:00:25,819 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:03:56,550 - 
-Epoch 18/60
-2025-12-12 12:03:56,550 - Train - Loss: 22.7262, MAE: 3.7408, MAPE: 5.35%, R2: 0.9526
-2025-12-12 12:03:56,550 - Val - Loss: 26.4897, MAE: 4.0615, MAPE: 5.87%, R2: 0.9376
-2025-12-12 12:03:56,550 - Epoch Training Time: 152.42 seconds
-2025-12-12 12:03:56,640 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:03:56,978 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:03:57,058 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:07:28,105 - 
-Epoch 19/60
-2025-12-12 12:07:28,106 - Train - Loss: 21.6602, MAE: 3.6623, MAPE: 5.23%, R2: 0.9548
-2025-12-12 12:07:28,106 - Val - Loss: 25.7072, MAE: 3.9946, MAPE: 5.83%, R2: 0.9394
-2025-12-12 12:07:28,106 - Epoch Training Time: 155.07 seconds
-2025-12-12 12:07:28,549 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:07:29,317 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:07:29,524 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:10:58,398 - 
-Epoch 20/60
-2025-12-12 12:10:58,398 - Train - Loss: 21.6779, MAE: 3.6680, MAPE: 5.23%, R2: 0.9548
-2025-12-12 12:10:58,400 - Val - Loss: 28.0375, MAE: 4.1706, MAPE: 6.12%, R2: 0.9340
-2025-12-12 12:10:58,400 - Epoch Training Time: 151.03 seconds
-2025-12-12 12:10:58,493 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:10:58,840 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:10:58,926 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:14:29,706 - 
-Epoch 21/60
-2025-12-12 12:14:29,708 - Train - Loss: 18.8748, MAE: 3.4218, MAPE: 4.89%, R2: 0.9607
-2025-12-12 12:14:29,708 - Val - Loss: 25.6345, MAE: 3.9837, MAPE: 5.78%, R2: 0.9396
-2025-12-12 12:14:29,708 - Epoch Training Time: 155.64 seconds
-2025-12-12 12:14:29,809 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:14:30,153 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:14:30,258 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:18:00,869 - 
-Epoch 22/60
-2025-12-12 12:18:00,869 - Train - Loss: 20.2087, MAE: 3.5441, MAPE: 5.05%, R2: 0.9579
-2025-12-12 12:18:00,869 - Val - Loss: 26.7266, MAE: 4.0809, MAPE: 5.88%, R2: 0.9370
-2025-12-12 12:18:00,869 - Epoch Training Time: 154.47 seconds
-2025-12-12 12:18:00,954 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:18:01,250 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:18:01,326 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:21:30,906 - 
-Epoch 23/60
-2025-12-12 12:21:30,906 - Train - Loss: 18.9734, MAE: 3.4241, MAPE: 4.89%, R2: 0.9604
-2025-12-12 12:21:30,906 - Val - Loss: 25.9172, MAE: 4.0069, MAPE: 5.81%, R2: 0.9389
-2025-12-12 12:21:30,906 - Epoch Training Time: 151.45 seconds
-2025-12-12 12:21:30,988 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:21:31,389 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:21:31,467 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:25:02,653 - 
-Epoch 24/60
-2025-12-12 12:25:02,653 - Train - Loss: 19.7520, MAE: 3.4686, MAPE: 4.92%, R2: 0.9588
-2025-12-12 12:25:02,653 - Val - Loss: 25.5734, MAE: 3.9711, MAPE: 5.80%, R2: 0.9398
-2025-12-12 12:25:02,653 - Epoch Training Time: 153.31 seconds
-2025-12-12 12:25:02,740 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:25:03,039 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:25:03,133 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:28:38,019 - 
-Epoch 25/60
-2025-12-12 12:28:38,019 - Train - Loss: 19.9941, MAE: 3.5133, MAPE: 5.00%, R2: 0.9583
-2025-12-12 12:28:38,019 - Val - Loss: 25.8258, MAE: 3.9963, MAPE: 5.84%, R2: 0.9392
-2025-12-12 12:28:38,019 - Epoch Training Time: 156.91 seconds
-2025-12-12 12:28:38,117 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:28:38,436 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:28:38,514 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:32:08,283 - 
-Epoch 26/60
-2025-12-12 12:32:08,283 - Train - Loss: 18.3784, MAE: 3.3647, MAPE: 4.82%, R2: 0.9617
-2025-12-12 12:32:08,283 - Val - Loss: 25.6855, MAE: 3.9850, MAPE: 5.80%, R2: 0.9395
-2025-12-12 12:32:08,283 - Epoch Training Time: 151.35 seconds
-2025-12-12 12:32:08,372 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:32:08,677 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:32:08,765 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:35:40,066 - 
-Epoch 27/60
-2025-12-12 12:35:40,066 - Train - Loss: 20.4515, MAE: 3.5328, MAPE: 5.04%, R2: 0.9574
-2025-12-12 12:35:40,066 - Val - Loss: 25.8136, MAE: 3.9904, MAPE: 5.84%, R2: 0.9392
-2025-12-12 12:35:40,066 - Epoch Training Time: 153.21 seconds
-2025-12-12 12:35:40,202 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:35:40,788 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:35:40,944 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:39:11,797 - 
-Epoch 28/60
-2025-12-12 12:39:11,797 - Train - Loss: 20.0631, MAE: 3.5178, MAPE: 5.03%, R2: 0.9582
-2025-12-12 12:39:11,797 - Val - Loss: 26.8128, MAE: 4.0790, MAPE: 5.87%, R2: 0.9368
-2025-12-12 12:39:11,797 - Epoch Training Time: 120.85 seconds
-2025-12-12 12:39:11,893 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:39:12,307 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:39:12,394 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:42:40,486 - 
-Epoch 29/60
-2025-12-12 12:42:40,486 - Train - Loss: 18.7743, MAE: 3.3981, MAPE: 4.84%, R2: 0.9608
-2025-12-12 12:42:40,486 - Val - Loss: 26.5578, MAE: 4.0637, MAPE: 5.86%, R2: 0.9374
-2025-12-12 12:42:40,486 - Epoch Training Time: 112.55 seconds
-2025-12-12 12:42:40,570 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:42:40,876 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:42:40,942 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:46:08,774 - 
-Epoch 30/60
-2025-12-12 12:46:08,774 - Train - Loss: 20.0981, MAE: 3.5327, MAPE: 5.05%, R2: 0.9581
-2025-12-12 12:46:08,774 - Val - Loss: 27.2519, MAE: 4.0931, MAPE: 6.03%, R2: 0.9358
-2025-12-12 12:46:08,774 - Epoch Training Time: 111.54 seconds
-2025-12-12 12:46:08,860 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:46:09,180 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:46:09,264 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:49:39,930 - 
-Epoch 31/60
-2025-12-12 12:49:39,930 - Train - Loss: 17.4568, MAE: 3.2514, MAPE: 4.65%, R2: 0.9636
-2025-12-12 12:49:39,930 - Val - Loss: 26.0100, MAE: 4.0158, MAPE: 5.83%, R2: 0.9387
-2025-12-12 12:49:39,930 - Epoch Training Time: 108.34 seconds
-2025-12-12 12:49:40,035 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:49:40,373 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:49:40,449 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:53:25,077 - 
-Epoch 32/60
-2025-12-12 12:53:25,077 - Train - Loss: 20.0407, MAE: 3.4997, MAPE: 5.00%, R2: 0.9582
-2025-12-12 12:53:25,077 - Val - Loss: 26.3708, MAE: 4.0485, MAPE: 5.85%, R2: 0.9379
-2025-12-12 12:53:25,077 - Epoch Training Time: 114.69 seconds
-2025-12-12 12:53:25,178 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:53:25,609 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:53:25,681 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 12:57:01,712 - 
-Epoch 33/60
-2025-12-12 12:57:01,712 - Train - Loss: 18.2452, MAE: 3.3333, MAPE: 4.76%, R2: 0.9620
-2025-12-12 12:57:01,712 - Val - Loss: 25.7879, MAE: 3.9928, MAPE: 5.82%, R2: 0.9392
-2025-12-12 12:57:01,712 - Epoch Training Time: 113.04 seconds
-2025-12-12 12:57:01,830 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 12:57:02,244 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 12:57:02,335 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 13:01:10,236 - 
-Epoch 34/60
-2025-12-12 13:01:10,237 - Train - Loss: 19.3471, MAE: 3.4426, MAPE: 4.91%, R2: 0.9597
-2025-12-12 13:01:10,237 - Val - Loss: 27.0201, MAE: 4.1017, MAPE: 5.90%, R2: 0.9363
-2025-12-12 13:01:10,237 - Epoch Training Time: 133.18 seconds
-2025-12-12 13:01:10,356 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 13:01:10,753 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 13:01:10,837 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 13:05:22,168 - 
-Epoch 35/60
-2025-12-12 13:05:22,168 - Train - Loss: 17.7325, MAE: 3.3033, MAPE: 4.72%, R2: 0.9630
-2025-12-12 13:05:22,168 - Val - Loss: 26.0455, MAE: 4.0204, MAPE: 5.83%, R2: 0.9386
-2025-12-12 13:05:22,168 - Epoch Training Time: 125.35 seconds
-2025-12-12 13:05:22,259 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 13:05:22,592 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 13:05:22,670 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 13:09:05,213 - 
-Epoch 36/60
-2025-12-12 13:09:05,214 - Train - Loss: 19.2690, MAE: 3.4690, MAPE: 4.94%, R2: 0.9598
-2025-12-12 13:09:05,214 - Val - Loss: 25.9220, MAE: 3.9970, MAPE: 5.85%, R2: 0.9389
-2025-12-12 13:09:05,214 - Epoch Training Time: 125.20 seconds
-2025-12-12 13:09:05,214 - 
-Evaluating on test set...
-2025-12-12 13:10:13,434 - 
-Test Set Results:
-2025-12-12 13:10:13,434 - Loss: 26.4025
-2025-12-12 13:10:13,434 - MAE: 4.0182
-2025-12-12 13:10:13,434 - MAPE: 5.83%
-2025-12-12 13:10:13,434 - R2 Score: 0.9461
-2025-12-12 13:10:13,434 - 
+2025-12-29 19:07:08,861 - Loss: 25.9909
+2025-12-29 19:07:08,861 - MAE: 3.9532
+2025-12-29 19:07:08,861 - MAPE: 5.79%
+2025-12-29 19:07:08,861 - R2 Score: 0.9468
+2025-12-29 19:07:08,861 - 
 Training Summary:
-2025-12-12 13:10:13,434 - Total Parameters: 11,177,025
-2025-12-12 13:10:13,434 - Trainable Parameters: 11,177,025
-2025-12-12 13:10:13,435 - Average Training Time per Epoch: 143.24 seconds
-2025-12-12 13:10:13,435 - Total Training Time: 5156.79 seconds
-2025-12-12 17:53:45,458 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-12-12 17:53:46,836 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-12-12 17:53:48,127 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-12 17:53:48,232 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-12 17:53:48,232 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-12 17:54:04,150 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-12 17:54:49,451 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-12-12 17:54:49,564 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-12-12 17:54:49,678 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-12 17:54:49,782 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-12 17:54:49,782 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-12 17:55:06,194 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-12 17:57:54,135 - 
-Epoch 1/60
-2025-12-12 17:57:54,135 - Train - Loss: 1897.3747, MAE: 35.2327, MAPE: 47.51%, R2: -2.9568
-2025-12-12 17:57:54,137 - Val - Loss: 1096.7831, MAE: 29.7196, MAPE: 39.24%, R2: -1.5838
-2025-12-12 17:57:54,137 - Epoch Training Time: 113.67 seconds
-2025-12-12 17:57:54,210 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 17:57:54,439 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 17:57:54,500 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:00:28,413 - 
-Epoch 2/60
-2025-12-12 18:00:28,413 - Train - Loss: 74.4128, MAE: 6.6834, MAPE: 9.59%, R2: 0.8448
-2025-12-12 18:00:28,413 - Val - Loss: 153.4098, MAE: 9.3062, MAPE: 12.51%, R2: 0.6386
-2025-12-12 18:00:28,413 - Epoch Training Time: 99.02 seconds
-2025-12-12 18:00:28,497 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:00:28,887 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:00:28,962 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:02:53,308 - 
-Epoch 3/60
-2025-12-12 18:02:53,310 - Train - Loss: 59.4309, MAE: 5.9392, MAPE: 8.49%, R2: 0.8761
-2025-12-12 18:02:53,310 - Val - Loss: 57.3587, MAE: 6.0585, MAPE: 8.51%, R2: 0.8649
-2025-12-12 18:02:53,310 - Epoch Training Time: 95.07 seconds
-2025-12-12 18:02:53,391 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:02:53,683 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:02:53,751 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:05:15,187 - 
-Epoch 4/60
-2025-12-12 18:05:15,187 - Train - Loss: 51.1774, MAE: 5.5965, MAPE: 8.07%, R2: 0.8933
-2025-12-12 18:05:15,187 - Val - Loss: 51.3320, MAE: 5.4561, MAPE: 7.71%, R2: 0.8791
-2025-12-12 18:05:15,187 - Epoch Training Time: 93.28 seconds
-2025-12-12 18:05:15,271 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:05:15,551 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:05:15,628 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:07:37,388 - 
-Epoch 5/60
-2025-12-12 18:07:37,388 - Train - Loss: 47.2255, MAE: 5.3414, MAPE: 7.70%, R2: 0.9015
-2025-12-12 18:07:37,388 - Val - Loss: 96.2081, MAE: 7.8957, MAPE: 11.43%, R2: 0.7734
-2025-12-12 18:07:37,388 - Epoch Training Time: 93.56 seconds
-2025-12-12 18:07:37,469 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:07:37,768 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:07:37,848 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:09:58,370 - 
-Epoch 6/60
-2025-12-12 18:09:58,370 - Train - Loss: 46.4345, MAE: 5.3043, MAPE: 7.55%, R2: 0.9032
-2025-12-12 18:09:58,370 - Val - Loss: 85.9022, MAE: 7.4010, MAPE: 9.89%, R2: 0.7976
-2025-12-12 18:09:58,370 - Epoch Training Time: 92.29 seconds
-2025-12-12 18:09:58,443 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:09:58,798 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:09:58,855 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:12:20,375 - 
-Epoch 7/60
-2025-12-12 18:12:20,376 - Train - Loss: 46.1947, MAE: 5.2958, MAPE: 7.62%, R2: 0.9037
-2025-12-12 18:12:20,376 - Val - Loss: 34.2825, MAE: 4.5694, MAPE: 6.78%, R2: 0.9192
-2025-12-12 18:12:20,376 - Epoch Training Time: 92.64 seconds
-2025-12-12 18:12:20,455 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:12:20,717 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:12:20,773 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:14:43,300 - 
-Epoch 8/60
-2025-12-12 18:14:43,300 - Train - Loss: 43.2266, MAE: 5.1521, MAPE: 7.36%, R2: 0.9099
-2025-12-12 18:14:43,300 - Val - Loss: 93.8209, MAE: 8.0680, MAPE: 10.86%, R2: 0.7790
-2025-12-12 18:14:43,300 - Epoch Training Time: 94.06 seconds
-2025-12-12 18:14:43,378 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:14:43,667 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:14:43,735 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:17:05,589 - 
-Epoch 9/60
-2025-12-12 18:17:05,589 - Train - Loss: 41.1105, MAE: 5.0239, MAPE: 7.21%, R2: 0.9143
-2025-12-12 18:17:05,589 - Val - Loss: 105.2815, MAE: 8.7810, MAPE: 12.94%, R2: 0.7520
-2025-12-12 18:17:05,589 - Epoch Training Time: 93.77 seconds
-2025-12-12 18:17:05,663 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:17:05,959 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:17:06,019 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:19:26,843 - 
-Epoch 10/60
-2025-12-12 18:19:26,843 - Train - Loss: 38.1216, MAE: 4.8245, MAPE: 6.95%, R2: 0.9205
-2025-12-12 18:19:26,843 - Val - Loss: 169.3305, MAE: 11.2106, MAPE: 16.42%, R2: 0.6011
-2025-12-12 18:19:26,843 - Epoch Training Time: 92.73 seconds
-2025-12-12 18:19:26,915 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:19:27,260 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:19:27,319 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:21:48,641 - 
-Epoch 11/60
-2025-12-12 18:21:48,641 - Train - Loss: 34.1501, MAE: 4.5609, MAPE: 6.51%, R2: 0.9288
-2025-12-12 18:21:48,641 - Val - Loss: 27.6285, MAE: 4.0721, MAPE: 5.92%, R2: 0.9349
-2025-12-12 18:21:48,641 - Epoch Training Time: 92.99 seconds
-2025-12-12 18:21:48,713 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:21:48,959 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:21:49,027 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:24:20,624 - 
-Epoch 12/60
-2025-12-12 18:24:20,624 - Train - Loss: 28.1102, MAE: 4.1423, MAPE: 5.91%, R2: 0.9414
-2025-12-12 18:24:20,626 - Val - Loss: 26.9522, MAE: 4.0356, MAPE: 5.86%, R2: 0.9365
-2025-12-12 18:24:20,626 - Epoch Training Time: 94.80 seconds
-2025-12-12 18:24:20,708 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:24:21,035 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:24:21,097 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:26:50,657 - 
-Epoch 13/60
-2025-12-12 18:26:50,657 - Train - Loss: 27.4870, MAE: 4.1195, MAPE: 5.89%, R2: 0.9427
-2025-12-12 18:26:50,657 - Val - Loss: 26.5437, MAE: 4.0247, MAPE: 5.89%, R2: 0.9375
-2025-12-12 18:26:50,657 - Epoch Training Time: 98.69 seconds
-2025-12-12 18:26:50,739 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:26:51,025 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:26:51,085 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:29:16,963 - 
-Epoch 14/60
-2025-12-12 18:29:16,965 - Train - Loss: 26.3091, MAE: 4.0189, MAPE: 5.74%, R2: 0.9452
-2025-12-12 18:29:16,965 - Val - Loss: 27.8400, MAE: 4.1628, MAPE: 6.15%, R2: 0.9344
-2025-12-12 18:29:16,965 - Epoch Training Time: 96.47 seconds
-2025-12-12 18:29:17,039 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:29:17,341 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:29:17,399 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:31:39,710 - 
-Epoch 15/60
-2025-12-12 18:31:39,710 - Train - Loss: 25.4755, MAE: 3.9460, MAPE: 5.64%, R2: 0.9469
-2025-12-12 18:31:39,710 - Val - Loss: 27.0131, MAE: 4.0980, MAPE: 5.97%, R2: 0.9364
-2025-12-12 18:31:39,710 - Epoch Training Time: 93.21 seconds
-2025-12-12 18:31:39,791 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:31:40,073 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:31:40,231 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:34:02,001 - 
-Epoch 16/60
-2025-12-12 18:34:02,003 - Train - Loss: 24.4765, MAE: 3.8758, MAPE: 5.58%, R2: 0.9489
-2025-12-12 18:34:02,003 - Val - Loss: 26.9409, MAE: 4.1056, MAPE: 5.97%, R2: 0.9365
-2025-12-12 18:34:02,003 - Epoch Training Time: 93.52 seconds
-2025-12-12 18:34:02,084 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:34:02,352 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:34:02,407 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:36:23,290 - 
-Epoch 17/60
-2025-12-12 18:36:23,290 - Train - Loss: 23.1206, MAE: 3.7840, MAPE: 5.45%, R2: 0.9518
-2025-12-12 18:36:23,290 - Val - Loss: 27.5217, MAE: 4.1418, MAPE: 6.05%, R2: 0.9352
-2025-12-12 18:36:23,290 - Epoch Training Time: 92.65 seconds
-2025-12-12 18:36:23,370 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:36:23,635 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:36:23,692 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:38:44,579 - 
-Epoch 18/60
-2025-12-12 18:38:44,579 - Train - Loss: 23.1501, MAE: 3.7560, MAPE: 5.34%, R2: 0.9517
-2025-12-12 18:38:44,579 - Val - Loss: 28.1756, MAE: 4.2008, MAPE: 6.19%, R2: 0.9336
-2025-12-12 18:38:44,579 - Epoch Training Time: 92.57 seconds
-2025-12-12 18:38:44,656 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:38:44,924 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:38:44,980 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:41:06,891 - 
-Epoch 19/60
-2025-12-12 18:41:06,891 - Train - Loss: 22.2986, MAE: 3.7225, MAPE: 5.34%, R2: 0.9535
-2025-12-12 18:41:06,891 - Val - Loss: 27.3882, MAE: 4.1360, MAPE: 6.10%, R2: 0.9355
-2025-12-12 18:41:06,891 - Epoch Training Time: 93.09 seconds
-2025-12-12 18:41:06,967 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:41:07,239 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:41:07,299 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:43:28,447 - 
-Epoch 20/60
-2025-12-12 18:43:28,447 - Train - Loss: 21.7463, MAE: 3.6721, MAPE: 5.26%, R2: 0.9546
-2025-12-12 18:43:28,447 - Val - Loss: 33.2900, MAE: 4.5266, MAPE: 6.39%, R2: 0.9216
-2025-12-12 18:43:28,447 - Epoch Training Time: 92.89 seconds
-2025-12-12 18:43:28,524 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:43:28,878 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:43:28,938 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:45:50,016 - 
-Epoch 21/60
-2025-12-12 18:45:50,016 - Train - Loss: 19.9214, MAE: 3.5185, MAPE: 5.02%, R2: 0.9584
-2025-12-12 18:45:50,016 - Val - Loss: 28.1137, MAE: 4.1733, MAPE: 6.01%, R2: 0.9338
-2025-12-12 18:45:50,016 - Epoch Training Time: 92.84 seconds
-2025-12-12 18:45:50,095 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:45:50,369 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:45:50,429 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:48:10,996 - 
-Epoch 22/60
-2025-12-12 18:48:10,996 - Train - Loss: 19.8354, MAE: 3.5001, MAPE: 5.01%, R2: 0.9586
-2025-12-12 18:48:10,996 - Val - Loss: 29.1327, MAE: 4.2433, MAPE: 6.07%, R2: 0.9314
-2025-12-12 18:48:10,996 - Epoch Training Time: 92.51 seconds
-2025-12-12 18:48:11,067 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:48:11,316 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:48:11,368 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:50:32,606 - 
-Epoch 23/60
-2025-12-12 18:50:32,606 - Train - Loss: 20.0891, MAE: 3.5094, MAPE: 5.01%, R2: 0.9581
-2025-12-12 18:50:32,606 - Val - Loss: 27.6774, MAE: 4.1376, MAPE: 5.98%, R2: 0.9348
-2025-12-12 18:50:32,606 - Epoch Training Time: 93.12 seconds
-2025-12-12 18:50:32,678 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:50:32,930 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:50:32,981 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:52:54,428 - 
-Epoch 24/60
-2025-12-12 18:52:54,428 - Train - Loss: 19.8137, MAE: 3.4971, MAPE: 5.03%, R2: 0.9587
-2025-12-12 18:52:54,428 - Val - Loss: 27.5068, MAE: 4.1411, MAPE: 6.05%, R2: 0.9352
-2025-12-12 18:52:54,428 - Epoch Training Time: 92.86 seconds
-2025-12-12 18:52:54,501 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 18:52:54,751 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 18:52:54,815 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 18:55:17,284 - 
-Epoch 25/60
-2025-12-12 18:55:17,284 - Train - Loss: 18.0496, MAE: 3.3360, MAPE: 4.78%, R2: 0.9624
-2025-12-12 18:55:17,284 - Val - Loss: 27.4490, MAE: 4.1191, MAPE: 5.96%, R2: 0.9353
-2025-12-12 18:55:17,284 - Epoch Training Time: 93.12 seconds
-2025-12-12 18:55:17,284 - 
-Evaluating on test set...
-2025-12-12 18:56:08,895 - 
-Test Set Results:
-2025-12-12 18:56:08,895 - Loss: 27.6088
-2025-12-12 18:56:08,895 - MAE: 4.1227
-2025-12-12 18:56:08,895 - MAPE: 5.88%
-2025-12-12 18:56:08,895 - R2 Score: 0.9438
-2025-12-12 18:56:08,895 - 
-Training Summary:
-2025-12-12 18:56:08,895 - Total Parameters: 11,177,025
-2025-12-12 18:56:08,895 - Trainable Parameters: 11,177,025
-2025-12-12 18:56:08,895 - Average Training Time per Epoch: 94.62 seconds
-2025-12-12 18:56:08,895 - Total Training Time: 2365.42 seconds
-2025-12-12 18:56:08,939 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-12 18:56:09,077 - 
-Applying RD pruning to ResNet18...
-2025-12-12 19:47:29,519 - Loaded 5282 image-depth-ir-mask-weight sets from train_large_cleaned_o1.txt
-2025-12-12 19:47:29,613 - Loaded 661 image-depth-ir-mask-weight sets from val_large_cleaned_o1.txt
-2025-12-12 19:47:29,818 - Loaded 665 image-depth-ir-mask-weight sets from test_large_cleaned_o1.txt
-2025-12-12 19:47:29,941 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-12 19:47:29,942 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-12 19:47:45,725 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-12 19:50:18,667 - 
-Epoch 1/60
-2025-12-12 19:50:18,668 - Train - Loss: 1793.5759, MAE: 34.2797, MAPE: 46.86%, R2: -2.7417
-2025-12-12 19:50:18,668 - Val - Loss: 1309.6259, MAE: 30.5947, MAPE: 41.67%, R2: -2.0852
-2025-12-12 19:50:18,668 - Epoch Training Time: 100.77 seconds
-2025-12-12 19:50:18,744 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 19:50:19,014 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 19:50:19,073 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 19:53:03,485 - 
-Epoch 2/60
-2025-12-12 19:53:03,485 - Train - Loss: 70.7473, MAE: 6.5580, MAPE: 9.39%, R2: 0.8525
-2025-12-12 19:53:03,485 - Val - Loss: 64.8438, MAE: 6.3582, MAPE: 8.93%, R2: 0.8472
-2025-12-12 19:53:03,485 - Epoch Training Time: 111.71 seconds
-2025-12-12 19:53:03,563 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 19:53:03,840 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 19:53:03,992 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 19:56:01,100 - 
-Epoch 3/60
-2025-12-12 19:56:01,100 - Train - Loss: 59.2978, MAE: 5.9843, MAPE: 8.58%, R2: 0.8764
-2025-12-12 19:56:01,100 - Val - Loss: 47.3561, MAE: 5.3281, MAPE: 7.67%, R2: 0.8884
-2025-12-12 19:56:01,100 - Epoch Training Time: 122.88 seconds
-2025-12-12 19:56:01,199 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 19:56:01,549 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 19:56:01,627 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 19:58:39,531 - 
-Epoch 4/60
-2025-12-12 19:58:39,532 - Train - Loss: 55.0519, MAE: 5.7546, MAPE: 8.26%, R2: 0.8852
-2025-12-12 19:58:39,532 - Val - Loss: 113.9173, MAE: 8.7521, MAPE: 12.58%, R2: 0.7316
-2025-12-12 19:58:39,532 - Epoch Training Time: 104.21 seconds
-2025-12-12 19:58:39,621 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 19:58:39,962 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 19:58:40,031 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:01:17,434 - 
-Epoch 5/60
-2025-12-12 20:01:17,434 - Train - Loss: 49.6372, MAE: 5.4864, MAPE: 7.89%, R2: 0.8965
-2025-12-12 20:01:17,434 - Val - Loss: 46.7211, MAE: 5.2339, MAPE: 7.64%, R2: 0.8899
-2025-12-12 20:01:17,434 - Epoch Training Time: 104.11 seconds
-2025-12-12 20:01:17,531 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:01:17,856 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:01:17,937 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:03:54,146 - 
-Epoch 6/60
-2025-12-12 20:03:54,146 - Train - Loss: 49.5619, MAE: 5.4633, MAPE: 7.81%, R2: 0.8967
-2025-12-12 20:03:54,147 - Val - Loss: 74.7777, MAE: 7.0382, MAPE: 10.39%, R2: 0.8238
-2025-12-12 20:03:54,147 - Epoch Training Time: 103.55 seconds
-2025-12-12 20:03:54,250 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:03:54,608 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:03:54,679 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:06:31,463 - 
-Epoch 7/60
-2025-12-12 20:06:31,463 - Train - Loss: 48.6391, MAE: 5.4224, MAPE: 7.68%, R2: 0.8986
-2025-12-12 20:06:31,463 - Val - Loss: 39.4721, MAE: 4.9643, MAPE: 7.55%, R2: 0.9070
-2025-12-12 20:06:31,463 - Epoch Training Time: 102.79 seconds
-2025-12-12 20:06:31,553 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:06:31,871 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:06:31,943 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:09:13,072 - 
-Epoch 8/60
-2025-12-12 20:09:13,072 - Train - Loss: 41.5103, MAE: 5.0266, MAPE: 7.23%, R2: 0.9134
-2025-12-12 20:09:13,072 - Val - Loss: 49.3264, MAE: 5.4835, MAPE: 7.79%, R2: 0.8838
-2025-12-12 20:09:13,072 - Epoch Training Time: 105.03 seconds
-2025-12-12 20:09:13,161 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:09:13,467 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:09:13,536 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:11:50,969 - 
-Epoch 9/60
-2025-12-12 20:11:50,969 - Train - Loss: 40.5254, MAE: 4.9826, MAPE: 7.15%, R2: 0.9155
-2025-12-12 20:11:50,969 - Val - Loss: 38.0829, MAE: 4.7504, MAPE: 6.83%, R2: 0.9103
-2025-12-12 20:11:50,969 - Epoch Training Time: 103.17 seconds
-2025-12-12 20:11:51,059 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:11:51,366 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:11:51,439 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:14:32,638 - 
-Epoch 10/60
-2025-12-12 20:14:32,638 - Train - Loss: 38.2529, MAE: 4.8382, MAPE: 6.89%, R2: 0.9203
-2025-12-12 20:14:32,640 - Val - Loss: 90.2638, MAE: 8.2090, MAPE: 12.26%, R2: 0.7874
-2025-12-12 20:14:32,640 - Epoch Training Time: 107.58 seconds
-2025-12-12 20:14:32,717 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:14:32,994 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:14:33,075 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:17:13,078 - 
-Epoch 11/60
-2025-12-12 20:17:13,078 - Train - Loss: 31.4054, MAE: 4.3831, MAPE: 6.30%, R2: 0.9345
-2025-12-12 20:17:13,078 - Val - Loss: 29.1750, MAE: 4.1615, MAPE: 6.08%, R2: 0.9313
-2025-12-12 20:17:13,078 - Epoch Training Time: 106.68 seconds
-2025-12-12 20:17:13,168 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:17:13,594 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:17:13,654 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:19:55,459 - 
-Epoch 12/60
-2025-12-12 20:19:55,460 - Train - Loss: 28.1829, MAE: 4.1471, MAPE: 5.94%, R2: 0.9412
-2025-12-12 20:19:55,460 - Val - Loss: 29.7185, MAE: 4.1876, MAPE: 6.06%, R2: 0.9300
-2025-12-12 20:19:55,460 - Epoch Training Time: 106.94 seconds
-2025-12-12 20:19:55,549 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:19:55,859 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:19:55,931 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:22:34,592 - 
-Epoch 13/60
-2025-12-12 20:22:34,592 - Train - Loss: 29.4331, MAE: 4.2456, MAPE: 6.05%, R2: 0.9386
-2025-12-12 20:22:34,592 - Val - Loss: 29.4603, MAE: 4.1984, MAPE: 6.08%, R2: 0.9306
-2025-12-12 20:22:34,592 - Epoch Training Time: 104.83 seconds
-2025-12-12 20:22:34,681 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:22:34,970 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:22:35,036 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:25:13,470 - 
-Epoch 14/60
-2025-12-12 20:25:13,470 - Train - Loss: 27.6490, MAE: 4.1272, MAPE: 5.91%, R2: 0.9423
-2025-12-12 20:25:13,470 - Val - Loss: 29.3643, MAE: 4.1649, MAPE: 6.06%, R2: 0.9308
-2025-12-12 20:25:13,470 - Epoch Training Time: 104.96 seconds
-2025-12-12 20:25:13,581 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:25:13,910 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:25:13,987 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:27:50,602 - 
-Epoch 15/60
-2025-12-12 20:27:50,602 - Train - Loss: 25.8400, MAE: 3.9978, MAPE: 5.73%, R2: 0.9461
-2025-12-12 20:27:50,602 - Val - Loss: 30.7739, MAE: 4.3309, MAPE: 6.21%, R2: 0.9275
-2025-12-12 20:27:50,602 - Epoch Training Time: 103.24 seconds
-2025-12-12 20:27:50,691 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:27:51,127 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:27:51,200 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:30:29,203 - 
-Epoch 16/60
-2025-12-12 20:30:29,203 - Train - Loss: 25.6279, MAE: 3.9654, MAPE: 5.64%, R2: 0.9466
-2025-12-12 20:30:29,203 - Val - Loss: 29.8746, MAE: 4.2236, MAPE: 6.12%, R2: 0.9296
-2025-12-12 20:30:29,203 - Epoch Training Time: 102.98 seconds
-2025-12-12 20:30:29,293 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:30:29,616 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:30:29,687 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:33:15,410 - 
-Epoch 17/60
-2025-12-12 20:33:15,410 - Train - Loss: 22.4982, MAE: 3.7249, MAPE: 5.37%, R2: 0.9531
-2025-12-12 20:33:15,410 - Val - Loss: 29.8871, MAE: 4.2483, MAPE: 6.15%, R2: 0.9296
-2025-12-12 20:33:15,410 - Epoch Training Time: 111.15 seconds
-2025-12-12 20:33:15,502 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:33:15,796 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:33:15,872 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:35:54,820 - 
-Epoch 18/60
-2025-12-12 20:35:54,820 - Train - Loss: 22.0831, MAE: 3.6712, MAPE: 5.26%, R2: 0.9540
-2025-12-12 20:35:54,820 - Val - Loss: 29.9084, MAE: 4.2414, MAPE: 6.16%, R2: 0.9295
-2025-12-12 20:35:54,820 - Epoch Training Time: 104.77 seconds
-2025-12-12 20:35:54,907 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:35:55,215 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:35:55,288 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:38:38,615 - 
-Epoch 19/60
-2025-12-12 20:38:38,616 - Train - Loss: 22.1914, MAE: 3.6825, MAPE: 5.30%, R2: 0.9537
-2025-12-12 20:38:38,616 - Val - Loss: 29.9259, MAE: 4.2504, MAPE: 6.14%, R2: 0.9295
-2025-12-12 20:38:38,616 - Epoch Training Time: 108.26 seconds
-2025-12-12 20:38:38,709 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:38:39,003 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:38:39,197 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:41:18,944 - 
-Epoch 20/60
-2025-12-12 20:41:18,944 - Train - Loss: 20.5945, MAE: 3.5709, MAPE: 5.12%, R2: 0.9570
-2025-12-12 20:41:18,944 - Val - Loss: 30.7408, MAE: 4.3283, MAPE: 6.21%, R2: 0.9276
-2025-12-12 20:41:18,944 - Epoch Training Time: 105.53 seconds
-2025-12-12 20:41:19,037 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:41:19,358 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:41:19,446 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:43:59,634 - 
-Epoch 21/60
-2025-12-12 20:43:59,634 - Train - Loss: 19.8670, MAE: 3.4869, MAPE: 4.99%, R2: 0.9586
-2025-12-12 20:43:59,634 - Val - Loss: 30.8890, MAE: 4.3166, MAPE: 6.19%, R2: 0.9272
-2025-12-12 20:43:59,634 - Epoch Training Time: 105.45 seconds
-2025-12-12 20:43:59,735 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:44:00,071 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:44:00,154 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:46:40,287 - 
-Epoch 22/60
-2025-12-12 20:46:40,287 - Train - Loss: 19.3668, MAE: 3.4602, MAPE: 4.96%, R2: 0.9596
-2025-12-12 20:46:40,287 - Val - Loss: 30.2487, MAE: 4.2697, MAPE: 6.15%, R2: 0.9287
-2025-12-12 20:46:40,287 - Epoch Training Time: 105.95 seconds
-2025-12-12 20:46:40,380 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-12 20:46:40,665 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-12 20:46:40,740 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-12 20:49:20,055 - 
-Epoch 23/60
-2025-12-12 20:49:20,055 - Train - Loss: 19.3468, MAE: 3.4703, MAPE: 4.97%, R2: 0.9597
-2025-12-12 20:49:20,055 - Val - Loss: 30.1048, MAE: 4.2693, MAPE: 6.19%, R2: 0.9291
-2025-12-12 20:49:20,055 - Epoch Training Time: 105.20 seconds
-2025-12-12 20:49:20,055 - 
-Evaluating on test set...
-2025-12-12 20:50:13,215 - 
-Test Set Results:
-2025-12-12 20:50:13,216 - Loss: 28.8746
-2025-12-12 20:50:13,216 - MAE: 4.0850
-2025-12-12 20:50:13,216 - MAPE: 5.89%
-2025-12-12 20:50:13,216 - R2 Score: 0.9412
-2025-12-12 20:50:13,216 - 
-Training Summary:
-2025-12-12 20:50:13,218 - Total Parameters: 11,177,025
-2025-12-12 20:50:13,218 - Trainable Parameters: 11,177,025
-2025-12-12 20:50:13,218 - Average Training Time per Epoch: 106.16 seconds
-2025-12-12 20:50:13,218 - Total Training Time: 2441.73 seconds
-2025-12-12 20:50:13,288 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-12 20:50:13,451 - 
-Applying RD pruning to ResNet18...
-2025-12-14 13:22:56,057 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-14 13:22:56,128 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-14 13:22:56,203 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-14 13:22:56,303 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-14 13:22:56,303 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-14 13:23:12,518 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-14 13:23:12,729 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-14 13:23:12,730 - 
-Evaluating on test set...
-2025-12-14 13:24:01,906 - 
-Test Set Results:
-2025-12-14 13:24:01,906 - Loss: 28.8746
-2025-12-14 13:24:01,906 - MAE: 4.0850
-2025-12-14 13:24:01,906 - MAPE: 5.89%
-2025-12-14 13:24:01,906 - R2 Score: 0.9412
-2025-12-14 13:24:01,965 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-14 22:36:36,503 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-14 22:36:36,584 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-14 22:36:36,659 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-14 22:36:36,762 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-14 22:36:36,762 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-14 22:36:54,912 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-14 22:36:55,111 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-14 22:36:55,111 - 
-Evaluating on test set...
-2025-12-14 22:38:38,641 - 
-Test Set Results:
-2025-12-14 22:38:38,641 - Loss: 28.8746
-2025-12-14 22:38:38,641 - MAE: 4.0850
-2025-12-14 22:38:38,641 - MAPE: 5.89%
-2025-12-14 22:38:38,641 - R2 Score: 0.9412
-2025-12-14 22:38:38,701 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-14 22:38:38,856 - 
-Applying RD pruning to ResNet18...
-2025-12-16 04:56:01,177 - Baseline sparsity: 0.0000, FLOPs ratio: 1.0000
-2025-12-16 04:56:01,177 - Pruned sparsity: 0.8000, FLOPs ratio: 0.2177
-2025-12-16 04:56:01,177 - 
-Evaluating pruned model on test set...
-2025-12-16 04:56:56,225 - 
-Pruned Test Set Results:
-2025-12-16 04:56:56,227 - Loss: 392.0477
-2025-12-16 04:56:56,227 - MAE: 16.3340
-2025-12-16 04:56:56,227 - MAPE: 23.03%
-2025-12-16 04:56:56,227 - R2 Score: 0.2151
-2025-12-16 04:57:12,395 - Parameter distribution plot saved at logs/topfinal\parameter_distribution_pruned.png
-2025-12-16 04:57:12,563 - Pruning comparison plot saved at logs/topfinal\pruning_comparison.png
-2025-12-16 04:57:12,654 - Pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_80.pth
-2025-12-16 12:32:55,557 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-16 12:32:56,758 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-16 12:32:57,978 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-16 12:32:58,091 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-16 12:32:58,091 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-16 12:33:16,687 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-16 12:33:16,901 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-16 12:33:16,901 - 
-Evaluating on test set...
-2025-12-16 12:34:16,303 - 
-Test Set Results:
-2025-12-16 12:34:16,303 - Loss: 28.8746
-2025-12-16 12:34:16,303 - MAE: 4.0850
-2025-12-16 12:34:16,303 - MAPE: 5.89%
-2025-12-16 12:34:16,303 - R2 Score: 0.9412
-2025-12-16 12:34:16,352 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-16 12:34:16,524 - 
-Applying RD pruning to ResNet18...
-2025-12-17 21:51:02,130 - Baseline sparsity: 0.0000, FLOPs ratio: 1.0000
-2025-12-17 21:51:02,131 - Pruned sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-17 21:51:02,131 - 
-Evaluating pruned model on test set...
-2025-12-17 21:52:34,062 - 
-Pruned Test Set Results:
-2025-12-17 21:52:34,062 - Loss: 28.5894
-2025-12-17 21:52:34,062 - MAE: 4.0930
-2025-12-17 21:52:34,062 - MAPE: 5.94%
-2025-12-17 21:52:34,062 - R2 Score: 0.9419
-2025-12-17 21:52:56,766 - Parameter distribution plot saved at logs/topfinal\parameter_distribution_pruned.png
-2025-12-17 21:52:56,996 - Pruning comparison plot saved at logs/topfinal\pruning_comparison.png
-2025-12-17 21:52:57,099 - Pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_40.pth
-2025-12-17 22:45:31,891 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-17 22:45:32,988 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-17 22:45:33,067 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-17 22:45:33,169 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-17 22:45:33,169 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-17 22:45:49,586 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-17 22:45:49,779 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-17 22:45:49,779 - 
-Evaluating on test set...
-2025-12-17 22:46:41,508 - 
-Test Set Results:
-2025-12-17 22:46:41,508 - Loss: 28.8746
-2025-12-17 22:46:41,508 - MAE: 4.0850
-2025-12-17 22:46:41,508 - MAPE: 5.89%
-2025-12-17 22:46:41,508 - R2 Score: 0.9412
-2025-12-17 22:46:41,562 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-17 22:46:41,744 - 
-Applying RD pruning to ResNet18...
-2025-12-17 22:46:43,304 - Baseline sparsity: 0.0000, FLOPs ratio: 1.0000
-2025-12-17 22:46:43,304 - Pruned sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-17 22:46:43,304 - 
-Evaluating pruned model on test set...
-2025-12-17 22:47:34,873 - 
-Pruned Test Set Results:
-2025-12-17 22:47:34,873 - Loss: 28.5894
-2025-12-17 22:47:34,874 - MAE: 4.0930
-2025-12-17 22:47:34,874 - MAPE: 5.94%
-2025-12-17 22:47:34,874 - R2 Score: 0.9419
-2025-12-17 22:47:51,382 - Parameter distribution plot saved at logs/topfinal\parameter_distribution_pruned.png
-2025-12-17 22:47:51,554 - Pruning comparison plot saved at logs/topfinal\pruning_comparison.png
-2025-12-17 22:47:51,650 - Pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_40.pth
-2025-12-17 22:47:51,972 - Global 60% pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_60.pth, sparsity=0.6000, flops_ratio=0.4000
-2025-12-18 19:11:25,015 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-18 19:11:25,109 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-18 19:11:25,193 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-18 19:11:25,294 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-18 19:11:25,295 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-18 19:11:41,851 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-18 19:11:42,050 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-18 19:11:42,050 - 
-Evaluating on test set...
-2025-12-18 19:12:37,408 - 
-Test Set Results:
-2025-12-18 19:12:37,409 - Loss: 28.8746
-2025-12-18 19:12:37,409 - MAE: 4.0850
-2025-12-18 19:12:37,409 - MAPE: 5.89%
-2025-12-18 19:12:37,409 - R2 Score: 0.9412
-2025-12-18 19:12:37,468 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-18 19:12:37,644 - 
-Applying RD pruning to ResNet18...
-2025-12-18 19:12:39,408 - Baseline sparsity: 0.0000, FLOPs ratio: 1.0000
-2025-12-18 19:12:39,408 - Pruned sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-18 19:12:39,408 - 
-Evaluating pruned model on test set...
-2025-12-18 19:19:27,670 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-18 19:19:27,743 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-18 19:19:27,821 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-18 19:19:27,924 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-18 19:19:27,924 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-18 19:19:44,360 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-18 19:19:44,556 - Loaded existing dense model from logs/topfinal/checkpoints\dense_model\resnet18_dense.pth, skip training.
-2025-12-18 19:19:44,558 - 
-Evaluating on test set...
-2025-12-18 19:20:37,369 - 
-Test Set Results:
-2025-12-18 19:20:37,369 - Loss: 28.8746
-2025-12-18 19:20:37,369 - MAE: 4.0850
-2025-12-18 19:20:37,369 - MAPE: 5.89%
-2025-12-18 19:20:37,369 - R2 Score: 0.9412
-2025-12-18 19:20:37,436 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-18 19:20:37,654 - 
-Applying RD pruning to ResNet18...
-2025-12-18 19:20:39,156 - Baseline sparsity: 0.0000, FLOPs ratio: 1.0000
-2025-12-18 19:20:39,156 - Pruned sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-18 19:20:39,156 - 
-Evaluating pruned model on test set...
-2025-12-18 19:21:33,118 - 
-Pruned Test Set Results:
-2025-12-18 19:21:33,120 - Loss: 28.5894
-2025-12-18 19:21:33,120 - MAE: 4.0930
-2025-12-18 19:21:33,120 - MAPE: 5.94%
-2025-12-18 19:21:33,120 - R2 Score: 0.9419
-2025-12-18 19:21:50,148 - Parameter distribution plot saved at logs/topfinal\parameter_distribution_pruned.png
-2025-12-18 19:21:50,317 - Pruning comparison plot saved at logs/topfinal\pruning_comparison.png
-2025-12-18 19:21:50,317 - 
-Evaluating on test set...
-2025-12-18 19:22:43,108 - 
-Test Set Results:
-2025-12-18 19:22:43,108 - Loss: 28.5894
-2025-12-18 19:22:43,108 - MAE: 4.0930
-2025-12-18 19:22:43,108 - MAPE: 5.94%
-2025-12-18 19:22:43,108 - R2 Score: 0.9419
-2025-12-18 19:22:43,210 - Dense model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-18 19:22:43,469 - 
-Applying RD pruning to ResNet18...
-2025-12-18 19:22:44,792 - Baseline sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-18 19:22:44,794 - Pruned sparsity: 0.4000, FLOPs ratio: 0.6097
-2025-12-18 19:22:44,794 - 
-Evaluating pruned model on test set...
-2025-12-18 19:23:38,744 - 
-Pruned Test Set Results:
-2025-12-18 19:23:38,744 - Loss: 28.5894
-2025-12-18 19:23:38,744 - MAE: 4.0930
-2025-12-18 19:23:38,744 - MAPE: 5.94%
-2025-12-18 19:23:38,744 - R2 Score: 0.9419
-2025-12-18 19:23:55,379 - Parameter distribution plot saved at logs/topfinal\parameter_distribution_pruned.png
-2025-12-18 19:23:55,620 - Pruning comparison plot saved at logs/topfinal\pruning_comparison.png
-2025-12-18 19:23:55,726 - Pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_40.pth
-2025-12-18 19:23:55,726 - 
-Creating 60% sparse model using RD pruning...
-2025-12-18 19:23:55,945 - 
-Applying RD pruning to ResNet18 with 60% target sparsity...
-2025-12-20 02:53:41,178 - 60% RD Pruned sparsity: 0.4128, FLOPs ratio: 0.5822
-2025-12-20 02:54:40,855 - 
-60% RD Pruned Test Set Results:
-2025-12-20 02:54:40,855 - Loss: 5968.5104
-2025-12-20 02:54:40,855 - MAE: 73.7478
-2025-12-20 02:54:40,855 - MAPE: 99.74%
-2025-12-20 02:54:40,855 - R2 Score: -11.1244
-2025-12-20 02:54:40,952 - 60% RD pruned model saved at logs/topfinal/checkpoints\pruned_model\resnet18_pruned_60.pth
-2025-12-20 12:18:10,799 - Loaded 5282 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\train_large_cleaned_o1.txt
-2025-12-20 12:18:12,429 - Loaded 661 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\val_large_cleaned_o1.txt
-2025-12-20 12:18:12,703 - Loaded 665 image-depth-ir-mask-weight sets from D:\Code\Python_Project\Pruning\Sheep_Weight\test_large_cleaned_o1.txt
-2025-12-20 12:18:12,822 - Model Parameters: Total=11,177,025, Trainable=11,177,025
-2025-12-20 12:18:12,823 - Model Parameters (MB): Total=42.64, Trainable=42.64
-2025-12-20 12:18:32,168 - Parameter distribution plot saved at logs/topfinal\parameter_distribution.png
-2025-12-20 12:22:02,091 - 
-Epoch 1/60
-2025-12-20 12:22:02,091 - Train - Loss: 1836.4739, MAE: 34.6119, MAPE: 46.37%, R2: -2.8293
-2025-12-20 12:22:02,091 - Val - Loss: 218.1177, MAE: 10.8616, MAPE: 15.15%, R2: 0.4862
-2025-12-20 12:22:02,092 - Epoch Training Time: 145.42 seconds
-2025-12-20 12:22:02,164 - Saved new best model with val_loss 218.1177 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:22:02,277 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:22:02,649 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:22:02,739 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:24:50,947 - 
-Epoch 2/60
-2025-12-20 12:24:50,947 - Train - Loss: 77.3549, MAE: 6.8734, MAPE: 9.98%, R2: 0.8387
-2025-12-20 12:24:50,947 - Val - Loss: 95.5988, MAE: 7.9726, MAPE: 11.13%, R2: 0.7748
-2025-12-20 12:24:50,947 - Epoch Training Time: 113.18 seconds
-2025-12-20 12:24:51,006 - Saved new best model with val_loss 95.5988 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:24:51,108 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:24:51,497 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:24:51,586 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:27:35,888 - 
-Epoch 3/60
-2025-12-20 12:27:35,890 - Train - Loss: 63.9322, MAE: 6.1906, MAPE: 8.94%, R2: 0.8666
-2025-12-20 12:27:35,890 - Val - Loss: 523.2721, MAE: 19.7412, MAPE: 27.69%, R2: -0.2327
-2025-12-20 12:27:35,890 - Epoch Training Time: 109.92 seconds
-2025-12-20 12:27:35,991 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:27:36,409 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:27:36,497 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:30:18,847 - 
-Epoch 4/60
-2025-12-20 12:30:18,847 - Train - Loss: 55.6894, MAE: 5.8229, MAPE: 8.39%, R2: 0.8838
-2025-12-20 12:30:18,849 - Val - Loss: 55.1595, MAE: 5.6211, MAPE: 8.67%, R2: 0.8701
-2025-12-20 12:30:18,849 - Epoch Training Time: 108.50 seconds
-2025-12-20 12:30:18,911 - Saved new best model with val_loss 55.1595 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:30:19,015 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:30:19,370 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:30:19,447 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:33:02,061 - 
-Epoch 5/60
-2025-12-20 12:33:02,062 - Train - Loss: 52.4738, MAE: 5.6192, MAPE: 8.03%, R2: 0.8906
-2025-12-20 12:33:02,062 - Val - Loss: 92.1781, MAE: 7.8167, MAPE: 10.93%, R2: 0.7828
-2025-12-20 12:33:02,063 - Epoch Training Time: 109.67 seconds
-2025-12-20 12:33:02,184 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:33:02,533 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:33:02,623 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:35:52,126 - 
-Epoch 6/60
-2025-12-20 12:35:52,127 - Train - Loss: 48.7503, MAE: 5.4354, MAPE: 7.87%, R2: 0.8984
-2025-12-20 12:35:52,127 - Val - Loss: 41.2442, MAE: 4.9392, MAPE: 7.20%, R2: 0.9028
-2025-12-20 12:35:52,127 - Epoch Training Time: 114.89 seconds
-2025-12-20 12:35:52,185 - Saved new best model with val_loss 41.2442 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:35:52,282 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:35:52,583 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:35:52,657 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:38:38,327 - 
-Epoch 7/60
-2025-12-20 12:38:38,327 - Train - Loss: 47.1087, MAE: 5.3776, MAPE: 7.75%, R2: 0.9018
-2025-12-20 12:38:38,327 - Val - Loss: 182.2928, MAE: 10.7494, MAPE: 14.19%, R2: 0.5706
-2025-12-20 12:38:38,327 - Epoch Training Time: 111.20 seconds
-2025-12-20 12:38:38,425 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:38:38,742 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:38:38,831 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:41:23,174 - 
-Epoch 8/60
-2025-12-20 12:41:23,174 - Train - Loss: 44.7960, MAE: 5.2559, MAPE: 7.51%, R2: 0.9066
-2025-12-20 12:41:23,175 - Val - Loss: 137.8791, MAE: 9.9637, MAPE: 14.22%, R2: 0.6752
-2025-12-20 12:41:23,175 - Epoch Training Time: 111.28 seconds
-2025-12-20 12:41:23,290 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:41:23,611 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:41:23,698 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:44:11,890 - 
-Epoch 9/60
-2025-12-20 12:44:11,890 - Train - Loss: 42.7162, MAE: 5.1412, MAPE: 7.42%, R2: 0.9109
-2025-12-20 12:44:11,890 - Val - Loss: 69.3033, MAE: 6.8184, MAPE: 9.15%, R2: 0.8367
-2025-12-20 12:44:11,890 - Epoch Training Time: 111.65 seconds
-2025-12-20 12:44:12,007 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:44:12,475 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:44:12,563 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:46:59,150 - 
-Epoch 10/60
-2025-12-20 12:46:59,150 - Train - Loss: 37.9306, MAE: 4.8227, MAPE: 6.91%, R2: 0.9209
-2025-12-20 12:46:59,150 - Val - Loss: 36.3805, MAE: 4.7193, MAPE: 7.07%, R2: 0.9143
-2025-12-20 12:46:59,150 - Epoch Training Time: 111.76 seconds
-2025-12-20 12:46:59,223 - Saved new best model with val_loss 36.3805 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:46:59,350 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:46:59,714 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:46:59,799 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:49:46,974 - 
-Epoch 11/60
-2025-12-20 12:49:46,975 - Train - Loss: 32.2531, MAE: 4.4337, MAPE: 6.35%, R2: 0.9328
-2025-12-20 12:49:46,975 - Val - Loss: 27.6150, MAE: 4.0968, MAPE: 6.01%, R2: 0.9349
-2025-12-20 12:49:46,975 - Epoch Training Time: 113.01 seconds
-2025-12-20 12:49:47,031 - Saved new best model with val_loss 27.6150 to logs/topfinal/checkpoints\dense_model\resnet18_dense.pth
-2025-12-20 12:49:47,214 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:49:47,530 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:49:47,606 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:52:33,303 - 
-Epoch 12/60
-2025-12-20 12:52:33,303 - Train - Loss: 28.5251, MAE: 4.1865, MAPE: 5.97%, R2: 0.9405
-2025-12-20 12:52:33,303 - Val - Loss: 28.2585, MAE: 4.1469, MAPE: 6.02%, R2: 0.9334
-2025-12-20 12:52:33,304 - Epoch Training Time: 110.90 seconds
-2025-12-20 12:52:33,409 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:52:33,749 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:52:33,844 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:55:41,453 - 
-Epoch 13/60
-2025-12-20 12:55:41,453 - Train - Loss: 28.2749, MAE: 4.1638, MAPE: 5.97%, R2: 0.9410
-2025-12-20 12:55:41,453 - Val - Loss: 28.7039, MAE: 4.2173, MAPE: 6.18%, R2: 0.9324
-2025-12-20 12:55:41,453 - Epoch Training Time: 124.30 seconds
-2025-12-20 12:55:41,590 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:55:41,960 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:55:42,045 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 12:58:39,682 - 
-Epoch 14/60
-2025-12-20 12:58:39,682 - Train - Loss: 25.1780, MAE: 3.9197, MAPE: 5.61%, R2: 0.9475
-2025-12-20 12:58:39,683 - Val - Loss: 28.7308, MAE: 4.2083, MAPE: 6.13%, R2: 0.9323
-2025-12-20 12:58:39,683 - Epoch Training Time: 122.04 seconds
-2025-12-20 12:58:39,782 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 12:58:40,111 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 12:58:40,186 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:01:32,092 - 
-Epoch 15/60
-2025-12-20 13:01:32,094 - Train - Loss: 27.9087, MAE: 4.1464, MAPE: 5.96%, R2: 0.9418
-2025-12-20 13:01:32,094 - Val - Loss: 31.5391, MAE: 4.3675, MAPE: 6.23%, R2: 0.9257
-2025-12-20 13:01:32,094 - Epoch Training Time: 116.19 seconds
-2025-12-20 13:01:32,193 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:01:32,685 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:01:32,775 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:04:22,135 - 
-Epoch 16/60
-2025-12-20 13:04:22,135 - Train - Loss: 26.1531, MAE: 3.9993, MAPE: 5.67%, R2: 0.9455
-2025-12-20 13:04:22,136 - Val - Loss: 27.8148, MAE: 4.1117, MAPE: 5.99%, R2: 0.9345
-2025-12-20 13:04:22,136 - Epoch Training Time: 116.49 seconds
-2025-12-20 13:04:22,260 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:04:22,618 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:04:22,702 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:07:02,178 - 
-Epoch 17/60
-2025-12-20 13:07:02,178 - Train - Loss: 23.9916, MAE: 3.8619, MAPE: 5.55%, R2: 0.9500
-2025-12-20 13:07:02,178 - Val - Loss: 30.5346, MAE: 4.2968, MAPE: 6.16%, R2: 0.9281
-2025-12-20 13:07:02,178 - Epoch Training Time: 106.99 seconds
-2025-12-20 13:07:02,281 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:07:02,595 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:07:02,677 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:09:42,191 - 
-Epoch 18/60
-2025-12-20 13:09:42,191 - Train - Loss: 24.4197, MAE: 3.8900, MAPE: 5.59%, R2: 0.9491
-2025-12-20 13:09:42,191 - Val - Loss: 30.6774, MAE: 4.3264, MAPE: 6.18%, R2: 0.9277
-2025-12-20 13:09:42,191 - Epoch Training Time: 107.42 seconds
-2025-12-20 13:09:42,292 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:09:42,618 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:09:42,695 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:12:22,131 - 
-Epoch 19/60
-2025-12-20 13:12:22,131 - Train - Loss: 22.6581, MAE: 3.7419, MAPE: 5.35%, R2: 0.9527
-2025-12-20 13:12:22,131 - Val - Loss: 28.4764, MAE: 4.1294, MAPE: 6.00%, R2: 0.9329
-2025-12-20 13:12:22,131 - Epoch Training Time: 107.54 seconds
-2025-12-20 13:12:22,238 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:12:22,570 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:12:22,760 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:15:02,228 - 
-Epoch 20/60
-2025-12-20 13:15:02,228 - Train - Loss: 21.2774, MAE: 3.6127, MAPE: 5.19%, R2: 0.9556
-2025-12-20 13:15:02,228 - Val - Loss: 30.9089, MAE: 4.3953, MAPE: 6.47%, R2: 0.9272
-2025-12-20 13:15:02,228 - Epoch Training Time: 107.67 seconds
-2025-12-20 13:15:02,322 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:15:02,614 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:15:02,696 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:17:41,607 - 
-Epoch 21/60
-2025-12-20 13:17:41,607 - Train - Loss: 22.2488, MAE: 3.6826, MAPE: 5.34%, R2: 0.9536
-2025-12-20 13:17:41,607 - Val - Loss: 28.2424, MAE: 4.1647, MAPE: 6.07%, R2: 0.9335
-2025-12-20 13:17:41,608 - Epoch Training Time: 106.91 seconds
-2025-12-20 13:17:41,708 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:17:42,029 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:17:42,122 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:20:21,444 - 
-Epoch 22/60
-2025-12-20 13:20:21,445 - Train - Loss: 22.1956, MAE: 3.7144, MAPE: 5.35%, R2: 0.9537
-2025-12-20 13:20:21,445 - Val - Loss: 28.4171, MAE: 4.1722, MAPE: 6.03%, R2: 0.9331
-2025-12-20 13:20:21,445 - Epoch Training Time: 107.04 seconds
-2025-12-20 13:20:21,554 - Loss curve saved at logs/topfinal\loss_curve.png
-2025-12-20 13:20:21,858 - Metrics curves saved at logs/topfinal\metrics_curves.png
-2025-12-20 13:20:21,933 - Training speed curve saved at logs/topfinal\training_speed.png
-2025-12-20 13:23:00,615 - 
-Epoch 23/60
-2025-12-20 13:23:00,617 - Train - Loss: 19.2495, MAE: 3.4477, MAPE: 4.96%, R2: 0.9598
-2025-12-20 13:23:00,617 - Val - Loss: 28.5779, MAE: 4.1843, MAPE: 6.06%, R2: 0.9327
-2025-12-20 13:23:00,617 - Epoch Training Time: 106.49 seconds
-2025-12-20 13:23:00,617 - Early stopping triggered after 12 epochs without improvement
-2025-12-20 13:23:00,617 - 
-Evaluating on test set...
-2025-12-20 13:23:54,030 - 
-Test Set Results:
-2025-12-20 13:23:54,030 - Loss: 27.3783
-2025-12-20 13:23:54,030 - MAE: 4.0346
-2025-12-20 13:23:54,031 - MAPE: 5.82%
-2025-12-20 13:23:54,031 - R2 Score: 0.9441
-2025-12-20 13:23:54,031 - 
-Training Summary:
-2025-12-20 13:23:54,031 - Total Parameters: 11,177,025
-2025-12-20 13:23:54,032 - Trainable Parameters: 11,177,025
-2025-12-20 13:23:54,032 - Average Training Time per Epoch: 113.06 seconds
-2025-12-20 13:23:54,032 - Total Training Time: 2600.45 seconds
-2025-12-20 13:23:54,087 - Last epoch model saved at logs/topfinal/checkpoints\dense_model\resnet18_dense_last.pth
+2025-12-29 19:07:08,861 - Total Parameters: 11,177,025
+2025-12-29 19:07:08,861 - Trainable Parameters: 11,177,025
+2025-12-29 19:07:08,861 - Average Training Time per Epoch: 110.30 seconds
+2025-12-29 19:07:08,861 - Total Training Time: 2978.03 seconds
+2025-12-29 19:07:08,927 - Last epoch model saved at D:\Code\Python_Project\Sheep_Weight\model\dense_model\resnet18_dense_last.pth

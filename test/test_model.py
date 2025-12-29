@@ -29,9 +29,10 @@ from config import Config
 from resnet import resnet18
 from utils import get_model_sparsity
 
-MODEL_B_PATH = "model/pruned_model/resnet18_pruned_last_40.pth"
+MODEL_PATH = "model/dense_model/resnet18_dense.pth"
+#MODEL_PATH = "model/pruned_model/resnet18_pruned_30.pth"
 DATASET = "imagenet"
-BATCH_SIZE = 2
+BATCH_SIZE = 48
 NUM_WORKERS = 0
 MAX_TEST_SAMPLES = 0
 LOG_PATH = "logs/test/test_model.log"

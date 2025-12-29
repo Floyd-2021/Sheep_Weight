@@ -27,7 +27,7 @@ from config import Config
 from pruners import RDPruner, prune_weights_reparam
 from resnet import resnet18
 
-DENSE_MODEL_PATH = REPO_ROOT / "model" / "dense_model" / "resnet18_dense.pth"
+DENSE_MODEL_PATH = REPO_ROOT / "model" / "dense_model" / "resnet18_dense_last.pth"
 PRUNED_MODEL_DIR = REPO_ROOT / "model" / "pruned_model"
 LOG_DIR = Path(__file__).resolve().parent
 
@@ -40,8 +40,17 @@ USE_SYNTH_DATA = False
 RD_CALIB_SIZE = 256
 RD_MAXSPS = 100
 RD_DATASET = "cifar"
+
+CLEAR_RD_CACHE = True
+NO_RD_CACHE = True
+RD_DP_WEIGHT_UNIT = 1
+RD_NUM_WORKERS = 12
+RD_PIN_MEMORY = True
+RD_PERSISTENT_WORKERS = True
+RD_PREFETCH_FACTOR = 2
+
 TARGETS = [
-    (0.5, "resnet18_pruned_50.pth"),
+    (0.5, "resnet18_pruned_last_50.pth"),
 ]
 
 
@@ -79,6 +88,8 @@ def perform_rd_pruning(
     device: torch.device,
     cfg: Config,
     logger: logging.Logger,
+    rd_cache_dir: Path,
+    rd_model_tag: str,
 ) -> nn.Module:
     model_to_prune = copy.deepcopy(dense_model).to(device)
     prune_weights_reparam(model_to_prune)
@@ -87,7 +98,7 @@ def perform_rd_pruning(
         pass
 
     rd_args = RDArgs()
-    rd_args.model = "resnet18_sheep"
+    rd_args.model = rd_model_tag
     rd_args.maxsps = RD_MAXSPS
     rd_args.dataset = RD_DATASET
     rd_args.synth_data = USE_SYNTH_DATA
@@ -99,7 +110,9 @@ def perform_rd_pruning(
     rd_args.prune_mode = "unstructured"
     rd_args.iter_start = 1
     rd_args.worst_case_curve = False
-    rd_args.rd_cache_dir = str(LOG_DIR / "rd_cache")
+    rd_args.rd_cache_dir = str(rd_cache_dir)
+    rd_args.no_cache = bool(NO_RD_CACHE)
+    rd_args.dp_weight_unit = int(RD_DP_WEIGHT_UNIT)
 
     container = resnet18(num_classes=1).to(device)
     container.load_state_dict(dense_model.state_dict(), strict=False)
@@ -138,7 +151,7 @@ def main() -> None:
         )
 
         val_dataset = CattleDepthDataset(path_list_file=cfg.val_data_path, transform=data_transform, config=cfg)
-        calib_size = min(256, len(val_dataset))
+        calib_size = min(int(RD_CALIB_SIZE), len(val_dataset))
         if calib_size < len(val_dataset):
             g = torch.Generator()
             g.manual_seed(0)
@@ -147,9 +160,20 @@ def main() -> None:
         else:
             val_dataset_for_pruning = val_dataset
 
-        val_loader = DataLoader(
-            val_dataset_for_pruning, batch_size=cfg.batch_size, shuffle=False, drop_last=False, num_workers=0
-        )
+        num_workers = int(RD_NUM_WORKERS)
+        pin_memory = bool(RD_PIN_MEMORY) and device.type == "cuda"
+        loader_kwargs = {
+            "batch_size": cfg.batch_size,
+            "shuffle": False,
+            "drop_last": False,
+            "num_workers": num_workers,
+            "pin_memory": pin_memory,
+        }
+        if num_workers > 0:
+            loader_kwargs["persistent_workers"] = bool(RD_PERSISTENT_WORKERS)
+            loader_kwargs["prefetch_factor"] = int(RD_PREFETCH_FACTOR)
+
+        val_loader = DataLoader(val_dataset_for_pruning, **loader_kwargs)
 
     dense_model = resnet18(num_classes=1).to(device)
     dense_ckpt = torch.load(str(DENSE_MODEL_PATH), map_location=device)
@@ -157,10 +181,22 @@ def main() -> None:
     dense_model.load_state_dict(dense_state, strict=False)
 
     logger.info(f"Input Model: {DENSE_MODEL_PATH}")
-    cache_root = LOG_DIR / "rd_cache"
-    if cache_root.exists():
-        shutil.rmtree(cache_root, ignore_errors=True)
-    cache_root.mkdir(parents=True, exist_ok=True)
+    logger.info(f"Calibration list: {cfg.val_data_path}")
+    logger.info(f"RD_CALIB_SIZE: {RD_CALIB_SIZE}")
+    logger.info(f"RD_DP_WEIGHT_UNIT: {RD_DP_WEIGHT_UNIT}")
+    if not USE_SYNTH_DATA:
+        logger.info(f"Calibration dataset size: {len(val_dataset_for_pruning)} / {len(val_dataset)}")
+
+    cache_run_key = f"{DENSE_MODEL_PATH.stem}__{Path(cfg.val_data_path).stem}__calib{int(RD_CALIB_SIZE)}__maxsps{int(RD_MAXSPS)}__seed0__rankl1"
+    cache_root = (LOG_DIR / "rd_cache" / cache_run_key).resolve()
+    if not NO_RD_CACHE:
+        if CLEAR_RD_CACHE and cache_root.exists():
+            shutil.rmtree(cache_root, ignore_errors=True)
+        cache_root.mkdir(parents=True, exist_ok=True)
+        logger.info(f"RD cache dir: {cache_root}")
+    else:
+        logger.info("RD cache disabled")
+    rd_model_tag = f"resnet18_sheep__{DENSE_MODEL_PATH.stem}"
 
     PRUNED_MODEL_DIR.mkdir(parents=True, exist_ok=True)
     for sparsity, filename in TARGETS:
@@ -170,7 +206,16 @@ def main() -> None:
             continue
         logger.info(f"Output Path: {output_path}")
         logger.info(f"Target Sparsity: {sparsity}")
-        pruned_model = perform_rd_pruning(dense_model, float(sparsity), val_loader, device, cfg, logger)
+        pruned_model = perform_rd_pruning(
+            dense_model,
+            float(sparsity),
+            val_loader,
+            device,
+            cfg,
+            logger,
+            rd_cache_dir=cache_root,
+            rd_model_tag=rd_model_tag,
+        )
         torch.save({"model_state_dict": pruned_model.state_dict()}, str(output_path))
         logger.info(f"Saved pruned model to {output_path}")
 

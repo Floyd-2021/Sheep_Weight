@@ -1,5 +1,8 @@
 from dataclasses import dataclass
 import os
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 @dataclass
 class Config:
@@ -38,9 +41,9 @@ class Config:
         # self.model_name = f"model_{model_type}" if model_type != '' else ''
 
         # 模型配置的保存路径
-        self.log_dir = f"logs/topfinal"                     ###### 这里修改训练好的模型以及测试集结果的保存路径
+        self.log_dir = str(REPO_ROOT / "logs" / "topfinal")
         #self.checkpoint_dir = f"{self.log_dir}/checkpoints"
-        self.checkpoint_dir = "model"
+        self.checkpoint_dir = str(REPO_ROOT / "model")
 
         # 添加梯度裁剪参数
         self.max_grad_norm = 1.0  # 梯度裁剪阈值

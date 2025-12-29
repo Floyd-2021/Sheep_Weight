@@ -31,8 +31,9 @@ from utils import get_model_sparsity
 
 MODEL_A_PATH = "model/dense_model/resnet18_dense.pth"
 MODEL_B_PATH = "model/dense_model/resnet18_dense_last.pth"
+#MODEL_B_PATH = "model/pruned_model/resnet18_pruned_last_50.pth"
 DATASET = "imagenet"
-BATCH_SIZE = 2
+BATCH_SIZE = 48
 NUM_WORKERS = 0
 MAX_TEST_SAMPLES = 0
 OUTPUT_DIR = "logs/test"

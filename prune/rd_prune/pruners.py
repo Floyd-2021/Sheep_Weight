@@ -62,6 +62,7 @@ Methods: All weights
 """
 
 def gen_rd_curves(net, loader, args, prefix=None, suffix=None):
+    no_cache = bool(getattr(args, "no_cache", False))
     if prefix is None:
         path_output = "./%s_ndz_%04d_rdcurves_channelwise_opt_dist" % (args.model, args.maxsps)
     else:
@@ -90,13 +91,14 @@ def gen_rd_curves(net, loader, args, prefix=None, suffix=None):
         l.close()
 
     print("total number of layers: %d" % (len(layers)))
-    print(f"saving curves to {path_output}")
-    isExists = os.path.exists(path_output)
-    if not isExists:
-        os.makedirs(path_output)
-    elif len(os.listdir(path_output)) == len(layers):
-        print("found curves in", path_output)
-        return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
+    if not no_cache:
+        print(f"saving curves to {path_output}")
+        isExists = os.path.exists(path_output)
+        if not isExists:
+            os.makedirs(path_output)
+        elif len(os.listdir(path_output)) == len(layers):
+            print("found curves in", path_output)
+            return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
 
     for l in range(0, len(layers)):
         layer_weights = layers[l].weight.clone()
@@ -115,6 +117,8 @@ def gen_rd_curves(net, loader, args, prefix=None, suffix=None):
     except RuntimeError:
         print("original network regression calibration, skipping top-k accuracy")
 
+    rd_dist = []
+    rd_phi = []
     with torch.no_grad():
         for layerid in range(len(layers)):
             print(f"generating curves for layer-{layerid}")
@@ -145,18 +149,25 @@ def gen_rd_curves(net, loader, args, prefix=None, suffix=None):
                 rst_dist[d] = cur_dist
                 layers[layerid].weight.data = layer_weights
 
-            io.savemat(
-                ("%s/%s_%03d.mat" % (path_output, args.model, layerid)),
-                {
-                    "rd_amount": rst_amount.cpu().numpy(),
-                    "rd_dist": rst_dist.cpu().numpy(),
-                }
-            )
+            if no_cache:
+                rd_dist.append(np.array([rst_dist.detach().cpu().numpy()]))
+                rd_phi.append(np.array([rst_amount.detach().cpu().numpy()]))
+            else:
+                io.savemat(
+                    ("%s/%s_%03d.mat" % (path_output, args.model, layerid)),
+                    {
+                        "rd_amount": rst_amount.cpu().numpy(),
+                        "rd_dist": rst_dist.cpu().numpy(),
+                    }
+                )
 
+    if no_cache:
+        return rd_dist, rd_phi
     return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
 
 
 def gen_rd_curves_synth_data(net, args, prefix=None, suffix=None):
+    no_cache = bool(getattr(args, "no_cache", False))
     if prefix is None:
         path_output = "./%s_ndz_%04d_rdcurves_channelwise_opt_dist_synth" % (args.model, args.maxsps)
     else:
@@ -169,13 +180,14 @@ def gen_rd_curves_synth_data(net, args, prefix=None, suffix=None):
 
     layers = common.findconv(net, False)
     print("total number of layers: %d" % (len(layers)))
-    print(f"saving curves to {path_output}")
-    isExists = os.path.exists(path_output)
-    if not isExists:
-        os.makedirs(path_output)
-    elif len(os.listdir(path_output)) == len(layers):
-        print("found curves in", path_output)
-        return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
+    if not no_cache:
+        print(f"saving curves to {path_output}")
+        isExists = os.path.exists(path_output)
+        if not isExists:
+            os.makedirs(path_output)
+        elif len(os.listdir(path_output)) == len(layers):
+            print("found curves in", path_output)
+            return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
 
     for l in range(0, len(layers)):
         layer_weights = layers[l].weight.clone()
@@ -197,6 +209,8 @@ def gen_rd_curves_synth_data(net, args, prefix=None, suffix=None):
     
     Y = common.predict_tensor(net, X, 256)
 
+    rd_dist = []
+    rd_phi = []
     with torch.no_grad():
         for layerid in range(len(layers)):
             print(f"generating curves for layer-{layerid}")
@@ -223,19 +237,28 @@ def gen_rd_curves_synth_data(net, args, prefix=None, suffix=None):
                 rst_dist[d] = cur_dist
                 layers[layerid].weight.data = layer_weights
 
-            io.savemat(
-                ("%s/%s_%03d.mat" % (path_output, args.model, layerid)),
-                {
-                    "rd_amount": rst_amount.cpu().numpy(),
-                    "rd_dist": rst_dist.cpu().numpy(),
-                },
-            )
+            if no_cache:
+                rd_dist.append(np.array([rst_dist.detach().cpu().numpy()]))
+                rd_phi.append(np.array([rst_amount.detach().cpu().numpy()]))
+            else:
+                io.savemat(
+                    ("%s/%s_%03d.mat" % (path_output, args.model, layerid)),
+                    {
+                        "rd_amount": rst_amount.cpu().numpy(),
+                        "rd_dist": rst_dist.cpu().numpy(),
+                    },
+                )
 
+    if no_cache:
+        return rd_dist, rd_phi
     return algo.load_rd_curve(args.model, layers, args.maxsps, path_output)
 
 
 class RDPruner:
     def __call__(self, model, amount, args, loader, container, to_prune_layerids=None, epoch_cnt=0):
+        no_cache = bool(getattr(args, "no_cache", False))
+        dp_weight_unit = int(getattr(args, "dp_weight_unit", 1) or 1)
+        dp_weight_unit = max(1, dp_weight_unit)
         if not hasattr(self, "amount"):  # initialize at first iter
             assert amount <= 1
             self.amount = amount
@@ -276,11 +299,19 @@ class RDPruner:
         print("SOLVING LAYER-WISE SPARSITY")
         dp_save_path = f"{cache_root}/weight_rewind_{args.weight_rewind}/{args.seed}/remask_per_iter_{args.remask_per_iter}/sp{target_sparsity}_{args.model}_ndz_{args.maxsps:04d}_rdcurves_ranking_{args.ranking}_opt_dist_dp.pkl"
         g = None
-        if os.path.exists(dp_save_path):
+        if (not no_cache) and os.path.exists(dp_save_path):
             p = pickle.load(open(dp_save_path, "rb"))
             g = p["g"]
         
-        pc_phi, dp, g = algo.dp_pruning(self.layers, rd_dist, rd_phi, target_sparsity, self.prev_pc, g=g)
+        pc_phi, dp, g = algo.dp_pruning(
+            self.layers,
+            rd_dist,
+            rd_phi,
+            target_sparsity,
+            self.prev_pc,
+            g=g,
+            weight_unit=dp_weight_unit,
+        )
         
         device = next(model.parameters()).device
         amounts = [torch.tensor(max(0, 1 - (1 - p[0]) / (1 - pp[0])), device=device) for p, pp in zip(pc_phi, self.prev_pc)]
@@ -288,18 +319,20 @@ class RDPruner:
         print(layers_str, "\n")
         self.prev_pc = pc_phi
         
-        if not os.path.exists(dp_save_path):
-            with open(dp_save_path,"wb") as f:
-                pickle.dump({"dp": dp, "g": g}, f)
+        if not no_cache:
+            if not os.path.exists(dp_save_path):
+                with open(dp_save_path, "wb") as f:
+                    pickle.dump({"dp": dp, "g": g}, f)
         self.amounts = amounts
         if args.prune_mode == "structured":
             prune_weights_l1structured(model, amounts, to_prune_layerids)
         else:
             prune_weights_l1predefined(model, amounts, to_prune_layerids)
 
-        mask_save_path = f"{cache_root}/weight_rewind_{args.weight_rewind}/{args.seed}/remask_per_iter_{args.remask_per_iter}/sp{target_sparsity}_{args.model}_ndz_{args.maxsps:04d}_rdcurves_ranking_{args.ranking}_opt_dist_mask.pt"
-        to_save = {k: v for k, v in model.state_dict().items() if "weight_mask" in k}
-        torch.save(to_save, mask_save_path)
+        if not no_cache:
+            mask_save_path = f"{cache_root}/weight_rewind_{args.weight_rewind}/{args.seed}/remask_per_iter_{args.remask_per_iter}/sp{target_sparsity}_{args.model}_ndz_{args.maxsps:04d}_rdcurves_ranking_{args.ranking}_opt_dist_mask.pt"
+            to_save = {k: v for k, v in model.state_dict().items() if "weight_mask" in k}
+            torch.save(to_save, mask_save_path)
         
         self.iter_cnt += 1
         return amounts, layers_str

@@ -200,12 +200,18 @@ def closest_value_index_torch(float_list: torch.Tensor, target):
 def closest_value_index_2d(float_list: torch.Tensor, target):
     return torch.argmin((float_list - target).abs(), dim=1)
 
-def dp_pruning(layers, rd_dist, rd_phi, target_sparsity, prev_pc, g=None, device="cpu", piece_length=4096):
+def dp_pruning(layers, rd_dist, rd_phi, target_sparsity, prev_pc, g=None, device="cpu", piece_length=4096, weight_unit: int = 1):
     device = torch.device(device)
 
     nlayers = len(layers)
-    nweights = np.array([layer.weight.numel() for layer in layers])
-    total_weights = sum(nweights)
+    nweights_raw = np.array([layer.weight.numel() for layer in layers])
+    weight_unit = int(weight_unit) if weight_unit else 1
+    weight_unit = max(1, weight_unit)
+    if weight_unit > 1:
+        nweights = np.ceil(nweights_raw / weight_unit).astype(int)
+    else:
+        nweights = nweights_raw.astype(int)
+    total_weights = int(nweights.sum())
     sorted_layer_indices = np.argsort(nweights)
     sorted_nweights = sorted(nweights)
     sorted_rd_dist = [torch.tensor(rd_dist).to(device)[sort_idx][0] for sort_idx in sorted_layer_indices]
