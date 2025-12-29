@@ -1,0 +1,26 @@
+2025-12-29 12:36:06,047 - Input Model: F:\File\Sheep_Weight\model\dense_model\resnet18_dense.pth
+2025-12-29 12:36:06,047 - Output Model: F:\File\Sheep_Weight\model\pruned_model\resnet18_pruned_manual.pth
+2025-12-29 12:36:06,332 - Found 21 prunable layers.
+2025-12-29 12:36:06,400 - Layer-0 (conv1): Pruned 16.0%
+2025-12-29 12:36:06,419 - Layer-1 (layer1.0.conv1): Pruned 25.0%
+2025-12-29 12:36:06,421 - Layer-2 (layer1.0.conv2): Pruned 39.0%
+2025-12-29 12:36:06,422 - Layer-3 (layer1.1.conv1): Pruned 39.0%
+2025-12-29 12:36:06,424 - Layer-4 (layer1.1.conv2): Pruned 31.0%
+2025-12-29 12:36:06,425 - Layer-5 (layer2.0.downsample.0): Pruned 8.0%
+2025-12-29 12:36:06,428 - Layer-6 (layer2.0.conv1): Pruned 43.0%
+2025-12-29 12:36:06,433 - Layer-7 (layer2.0.conv2): Pruned 43.0%
+2025-12-29 12:36:06,434 - Layer-8 (layer2.1.conv1): Pruned 45.0%
+2025-12-29 12:36:06,437 - Layer-9 (layer2.1.conv2): Pruned 38.0%
+2025-12-29 12:36:06,438 - Layer-10 (layer3.0.downsample.0): Pruned 21.6%
+2025-12-29 12:36:06,438 - Layer-11 (layer3.0.conv1): Pruned 52.0%
+2025-12-29 12:36:06,439 - Layer-12 (layer3.0.conv2): Pruned 38.0%
+2025-12-29 12:36:06,441 - Layer-13 (layer3.1.conv1): Pruned 49.0%
+2025-12-29 12:36:06,442 - Layer-14 (layer3.1.conv2): Pruned 40.0%
+2025-12-29 12:36:06,442 - Layer-15 (layer4.0.downsample.0): Pruned 16.0%
+2025-12-29 12:36:06,446 - Layer-16 (layer4.0.conv1): Pruned 51.0%
+2025-12-29 12:36:06,449 - Layer-17 (layer4.0.conv2): Pruned 42.0%
+2025-12-29 12:36:06,450 - Layer-18 (layer4.1.conv1): Pruned 36.0%
+2025-12-29 12:36:06,453 - Layer-19 (layer4.1.conv2): Pruned 35.0%
+2025-12-29 12:36:06,453 - Layer-20 (fc): Skip
+2025-12-29 12:36:07,616 - Saved pruned model to F:\File\Sheep_Weight\model\pruned_model\resnet18_pruned_manual.pth
+2025-12-29 12:36:07,641 - Global Sparsity: 39.97%
