@@ -1,0 +1,45 @@
+{
+  "model_a": "D:\\Code\\Python_Project\\Sheep_Weight\\model\\dense_model\\resnet18_dense.pth",
+  "model_b": "D:\\Code\\Python_Project\\Sheep_Weight\\model\\dense_model\\resnet18_dense_last.pth",
+  "label_a": "resnet18_dense",
+  "label_b": "resnet18_dense_last",
+  "dataset": "imagenet",
+  "batch_size": 48,
+  "metrics": {
+    "a": {
+      "mae": 4.020216941833496,
+      "mape": 5.812436103820801,
+      "r2": 0.9458241996320952,
+      "mse": 26.5255834034511
+    },
+    "b": {
+      "mae": 3.9532268047332764,
+      "mape": 5.792991638183594,
+      "r2": 0.9467831541580376,
+      "mse": 25.990897178649902
+    }
+  },
+  "timing": {
+    "a": {
+      "time_per_image_ms": 0.45037045198328357,
+      "images_per_second": 2220.394334478047,
+      "time_per_batch_ms": 21.267493565877277,
+      "measured_images": 425
+    },
+    "b": {
+      "time_per_image_ms": 0.4459947698256549,
+      "images_per_second": 2242.1787600579105,
+      "time_per_batch_ms": 21.060864130655926,
+      "measured_images": 425
+    }
+  },
+  "params": {
+    "a_total_params": 11177025,
+    "b_total_params": 11177025,
+    "a_sparsity": 0.0,
+    "b_sparsity": 0.0,
+    "a_flops_ratio": 1.0,
+    "b_flops_ratio": 1.0
+  },
+  "output_dir": "D:\\Code\\Python_Project\\Sheep_Weight\\logs\\test\\resnet18_dense_vs_resnet18_dense_last"
+}
